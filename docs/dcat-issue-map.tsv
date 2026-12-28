@@ -1,0 +1,1920 @@
+dcat_id	github_number	title
+gastrolog-m320	89	Backend: Retention & Storage
+gastrolog-4brs	90	TTL-based chunk deletion
+gastrolog-441g	91	Size-based retention (keep last N bytes)
+gastrolog-3u5j	92	Background cleanup goroutine
+gastrolog-vpfo	93	Optional compression for sealed chunks
+gastrolog-2q6v	94	Backend: Ingesters
+gastrolog-2cm5	95	OTLP ingester (OpenTelemetry logs, gRPC and HTTP)
+gastrolog-3xtx	96	Fluent Forward ingester
+gastrolog-3kvv	97	Kafka consumer ingester
+gastrolog-3mz7	98	Backpressure signaling
+gastrolog-zx9n	99	Per-ingester metrics
+gastrolog-1cb0	100	Backend: Format-Specific Indexes
+gastrolog-58zz	101	JSON index (top-level fields, nested paths, arrays)
+gastrolog-efmt	102	Apache/Nginx access log index
+gastrolog-301q	103	Logfmt index
+gastrolog-5g66	104	Backend: Query Enhancements
+gastrolog-316n	105	Aggregation functions (count, count_distinct, min, max)
+gastrolog-5991	106	Group by time buckets
+gastrolog-5oh4	107	Group by attribute values
+gastrolog-5hln	108	Regex support in token search
+gastrolog-602q	109	Prefix/suffix and glob pattern matching
+gastrolog-55dr	110	Query cost estimation in explain
+gastrolog-3mlc	111	Query timeout enforcement
+gastrolog-5k2l	112	Result size limits
+gastrolog-5tn3	113	Backend: Observability & Operations
+gastrolog-636t	114	Prometheus metrics endpoint
+gastrolog-3h3u	115	Dockerfile
+gastrolog-ajs7	116	Helm chart
+gastrolog-1kku	117	systemd service file
+gastrolog-5b6d	118	Config versioning and rollback
+gastrolog-3ccd	119	Backend: Security
+gastrolog-2lzw	120	Cluster port TLS and node enrollment
+gastrolog-39gg	121	API tokens for REPL/CLI access
+gastrolog-3ptp	122	Store-level read/write permissions
+gastrolog-3syn	123	Query restrictions per user/token
+gastrolog-1843	124	Frontend: Live Tail Polish
+gastrolog-2ql0	125	"X new logs" indicator when scrolled up
+gastrolog-1ion	126	Rate limiting for high-volume follow streams
+gastrolog-2y26	127	Connection status indicator for follow mode
+gastrolog-3ego	128	Auto-reconnect on follow disconnect
+gastrolog-3ofz	129	Frontend: Store & Chunk Management
+gastrolog-5jcl	130	Store health indicators
+gastrolog-3bdn	131	Chunk browser (ListChunks RPC)
+gastrolog-jzqa	132	Chunk timeline visualization
+gastrolog-iyw1	133	Chunk detail view with index status
+gastrolog-rt87	134	Dashboard widgets for key metrics
+gastrolog-4dnp	135	Frontend: Query UX
+gastrolog-2ums	136	Syntax highlighting in query input
+gastrolog-och9	137	Query history (localStorage)
+gastrolog-ibxm	138	Saved queries
+gastrolog-5lgo	139	Auto-complete for known attribute keys
+gastrolog-2895	140	Show Context (records before/after match)
+gastrolog-4wbl	141	Jump to Time feature
+gastrolog-16ju	142	Link related logs by trace ID
+gastrolog-5de8	143	Export results as JSON/CSV
+gastrolog-1cvc	144	Copy log lines to clipboard
+gastrolog-1v88	145	Frontend: Polish
+gastrolog-vllj	146	Responsive design for tablet viewports
+gastrolog-2t4i	147	Collapsible sidebar for mobile
+gastrolog-zmjn	148	Touch-friendly controls
+gastrolog-52qc	149	ARIA labels and accessibility
+gastrolog-1rvr	150	Performance optimization (code splitting, bundle size)
+gastrolog-1ryc	151	Frontend code discipline: deduplicate, extract reusable components, improve types
+gastrolog-1m5j	152	Retention policies (TTL, size-based, background cleanup)
+gastrolog-1fuw	153	Cron-based chunk rotation
+gastrolog-6a1w	154	Backend: Users & Authentication
+gastrolog-54xw	155	User registration and login
+gastrolog-2bod	156	API authentication (JWT/session tokens)
+gastrolog-2m25	157	User preferences storage
+gastrolog-36q0	158	Password reset flow
+gastrolog-pid0	159	User management admin API
+gastrolog-5dwj	160	No sort direction toggle in follow mode
+gastrolog-1t1q	161	Unified logging for all chunk rotation events
+gastrolog-26tu	162	Migrate retention sweeps to shared scheduler
+gastrolog-46qh	163	Migrate index builds and other ad-hoc tasks to shared scheduler
+gastrolog-2801	164	Relative time ranges (last=5m) instead of absolute start/end
+gastrolog-6cqv	165	Backend: Server Configuration
+gastrolog-gf26	166	Configurable max concurrent scheduler jobs
+gastrolog-590g	167	Structural JSON index (GIN-style path/containment queries)
+gastrolog-3v8w	168	RELP ingester (reliable syslog transport)
+gastrolog-2pr9	169	File tail ingester (local log file watching)
+gastrolog-1lua	170	Health & Statistics
+gastrolog-yjw5	171	Distributed ingestion and query
+gastrolog-3jep	172	Headless agent mode
+gastrolog-24mr	173	Federated search
+gastrolog-1uxv	174	Cluster discovery and membership
+gastrolog-9imh	175	Data replication
+gastrolog-2tkq	176	Shard-based ingestion routing
+gastrolog-1ntu	177	Remote chunk transfer
+gastrolog-1ulp	178	Server-side KV config store
+gastrolog-16dy	179	Server settings UI (Service tab)
+gastrolog-68wz	180	Frontend login and registration UI
+gastrolog-3brt	181	Configurable password policy
+gastrolog-1z89	182	User menu (account actions dropdown)
+gastrolog-2hso	183	System Inspector
+gastrolog-2mhm	184	Inspector view shell (route, layout, tab navigation)
+gastrolog-3se0	185	Click histogram bar segment to filter by level
+gastrolog-qryt	186	Cycle theme with single icon instead of three buttons
+gastrolog-s951	187	TLS support
+gastrolog-44h6	188	Certificate management
+gastrolog-q232	189	Enable TLS on HTTP endpoint
+gastrolog-3z1o	190	Add support for multiple color themes
+gastrolog-3bdj	191	Timestamp handling improvements
+gastrolog-371z	192	Big/small time: store config and header flag for nanosecond vs microsecond timestamp precision
+gastrolog-5fbl	193	Track IngestTS and SourceTS min/max in unsealed chunk metadata
+gastrolog-jhj3	194	Ingest and Source timestamp indexes in sealed chunks
+gastrolog-5naw	195	Documentation
+gastrolog-3wgp	196	Fill in README.md
+gastrolog-1jzh	197	Advanced log handling
+gastrolog-5nfe	198	Multi-line log events: detect and group stack traces and continuation lines
+gastrolog-1n9u	199	Extract SourceTS from log message content when not in envelope
+gastrolog-ceqz	200	Configurable log parsing and field extraction
+gastrolog-18cm	201	Docker logs ingester
+gastrolog-5zfq	202	Chatterbox: multi-record formatter for stack dumps and help output
+gastrolog-mm0t	203	Store Management
+gastrolog-1yzb	204	Delete store
+gastrolog-4j8d	205	Migrate between store types
+gastrolog-1bsa	206	Export store
+gastrolog-3drr	207	Import store
+gastrolog-67es	208	Clone store
+gastrolog-3amv	209	Reindex store
+gastrolog-5uz4	210	Validate store
+gastrolog-x7cu	211	Compact / vacuum store
+gastrolog-58yr	212	Rename store
+gastrolog-1gt0	213	Merge stores
+gastrolog-3cxn	214	Decommission store
+gastrolog-43qn	215	Detailed store stats
+gastrolog-1ak9	216	Pause / resume store ingestion
+gastrolog-36vb	217	Prevent nested store directories (file store)
+gastrolog-4sd2	218	Help system harness
+gastrolog-4yzo	219	Help: Storage engines
+gastrolog-3b89	220	Help: Ingesters
+gastrolog-3y1k	221	Help: Indexers
+gastrolog-q431	222	Help: Query engine
+gastrolog-5krk	223	Help: Policies
+gastrolog-2bws	224	Help: User management
+gastrolog-2499	225	Help: General concepts
+gastrolog-1hj9	226	Help: Architectural decisions
+gastrolog-5kme	227	UI improvements
+gastrolog-9j0s	228	Toggle syntax highlighting intensity
+gastrolog-3t6m	229	Multiple color schemes
+gastrolog-5rmf	230	Separate certificate storage from TLS server settings in config store
+gastrolog-1use	231	Introduce data directory with platform-appropriate defaults
+frontend-15k3	232	Details sidebar appears when nothing is selected
+frontend-1iml	233	Source timestamp digester should support more common date formats
+frontend-1tp6	234	Syntax highlighter should recognize more timestamp formats
+gastrolog-3j8k	235	Search results load too many records before user scrolls
+gastrolog-5t60	236	Timestamp digester: extract source_ts from raw log lines
+backend-28kp	237	Add enabled/disabled toggle to ingesters
+frontend-1ile	238	Componentize shared settings panel patterns
+gastrolog-gmd7	239	Frontend componentization & cleanup
+gastrolog-3l17	240	Extract shared Dialog component
+gastrolog-207q	241	Decompose App.tsx
+gastrolog-1zpz	242	Consolidate unit format/parse utilities
+gastrolog-3ug2	243	Extract useCrudHandlers hook for settings panels
+gastrolog-4c9b	244	Extract PrimaryButton and GhostButton components
+gastrolog-5qmh	245	Move shared SVG icons to icons.tsx
+gastrolog-sud2	246	Generalize ExpandableCard from SettingsCard
+gastrolog-z8qb	247	Extract Checkbox component
+gastrolog-2bhj	248	Extract AuthFormField component
+gastrolog-akwa	249	Extract UsedByStatus component
+gastrolog-540n	250	Frontend Testing
+gastrolog-17gb	251	Set up bun test infrastructure
+gastrolog-16q6	252	Unit tests for pure utility functions
+gastrolog-5hi0	253	Unit tests for query tokenizer
+gastrolog-46ub	254	Unit tests for custom React hooks
+gastrolog-1zdo	255	Component tests for settings and dialogs
+gastrolog-49tk	256	Pause store ingestion
+gastrolog-1tud	257	File store silently recreates missing data directory on startup
+gastrolog-63au	258	Show active jobs in an inspector tab
+gastrolog-upjh	259	Adopt surrogate primary keys across all persistent entities
+gastrolog-5j0v	260	Remove microsecond timestamp precision option — standardize on nanoseconds
+gastrolog-jhkv	261	First-time setup wizard
+backend-3xs0	262	Frontend silently swallows 401 errors — no global auth error handling
+gastrolog-28wr	263	Consolidate orchestrator store registries into a Store struct
+gastrolog-3skq	264	MergeStores overwrites WriteTS, breaking time-range queries
+gastrolog-2pyf	265	Move long-running store jobs into scheduler with job IDs for progress monitoring
+gastrolog-6peh	266	Add Jobs tab to Inspector with streaming job updates
+backend-77si	267	CloneStore should support choosing destination storage type
+gastrolog-2m8q	268	Add Ingester/Store should prompt for type before showing config card
+backend-5tct	269	Replace Clone with Migrate, restrict Merge
+gastrolog-3j66	270	Convert config IDs from string to uuid.UUID
+gastrolog-4y9a	271	Code quality
+gastrolog-51y6	272	Backend code quality
+gastrolog-3uml	273	Frontend code quality
+gastrolog-5v7u	274	Remove dead code and unused imports
+gastrolog-2wjt	275	Consistent error handling
+gastrolog-1uly	276	Improve test coverage
+gastrolog-1099	277	Fix staticcheck and linter warnings
+gastrolog-3tk6	278	Remove dead code and unused imports
+gastrolog-3v0e	279	Fix TypeScript type safety
+gastrolog-64i5	280	Fix ESLint and formatting warnings
+gastrolog-1ykd	281	Consistent component patterns
+gastrolog-5oqd	282	Modernize to Go 1.25+ idioms
+gastrolog-2aah	283	Split large files
+gastrolog-12zd	284	Split large files
+gastrolog-nnlc	285	Improve separation of concerns
+gastrolog-2x13	286	Improve separation of concerns
+gastrolog-5ou7	287	Reduce code duplication
+gastrolog-4w31	288	Reduce code duplication
+backend-3mni	289	Upgrade to Go 1.26
+gastrolog-5run	290	Ensure adequate functional path coverage
+gastrolog-23hv	291	Ensure adequate functional path coverage
+gastrolog-4ia9	292	Move data movement logic from server to orchestrator
+gastrolog-2vo4	293	Eliminate direct ChunkManager/IndexManager access from server
+gastrolog-1383	294	Move histogram and context queries from server to query engine
+gastrolog-iwoo	295	Extract sub-components from Orchestrator god object
+gastrolog-gue8	296	Break up ApplyConfig into focused functions
+gastrolog-28zd	297	Reduce ConfigServer bidirectional coupling with orchestrator
+gastrolog-2dsz	298	Monitor query scanner filter function growth
+frontend-45uv	299	Add ESLint configuration
+gastrolog-637y	300	Follow mode stops updating after store migration
+gastrolog-5rt0	301	Remove REPL (YAGNI)
+frontend-4oss	302	Replace dialog tab headers with sidebar navigation for Settings and Inspector
+gastrolog-4sv1	303	Add Mermaid diagram rendering to help system
+gastrolog-4rkg	304	Rename datadir to home
+gastrolog-3owf	305	Show store names instead of UUIDs in policy 'used by' references
+gastrolog-36ku	306	Refine help topics for consistent detail level and readability
+gastrolog-2xh8	307	Key dictionary encoding for attr.log
+gastrolog-4y4z	308	Support human-friendly and locale-aware timestamp formats in queries
+gastrolog-5man	309	Toast flood on stale resume token (chunk no longer exists)
+gastrolog-1jld	310	Switch CLI argument parsing from flag to Cobra
+gastrolog-29qu	311	Embed built frontend assets into Go binary
+gastrolog-2hb5	312	Build & Deployment Pipeline
+gastrolog-1n4p	313	Version injection via -ldflags at build time
+gastrolog-s6kg	314	Cross-compilation and release build targets
+gastrolog-201f	315	HTTP response compression middleware
+gastrolog-4mo7	316	Login page flickers in an infinite render loop
+gastrolog-u7tz	317	GitHub Actions release pipeline (CI + release workflow)
+gastrolog-45gi	318	Multi-arch Docker builds in release workflow
+gastrolog-4llf	319	Add About section to help system
+gastrolog-2saq	320	Docker Compose and Dockerfile improvements
+gastrolog-6b6m	321	Squash SQLite migrations into a single init migration
+gastrolog-1anu	322	Add Skip button to setup wizard
+gastrolog-26af	323	Show password policy rules inline during password entry
+gastrolog-5ap5	324	Add "Recipes" help section with client-side configuration guides for ingesters
+gastrolog-3yg3	325	Unify Docker ingester filters with querylang filter engine
+gastrolog-2swd	326	Chatterbox help doc missing attributes and format descriptions
+gastrolog-ochp	327	Route help navigation via URL search param for browser back/forward
+gastrolog-63ou	328	Route settings and inspector dialogs via URL search params
+gastrolog-37xs	329	Make HTTPS port configurable in service settings
+gastrolog-v5pq	330	Move user preferences into a JSON column on the users table
+backend-b3vf	331	Histogram missing severity colors in search mode
+gastrolog-4enf	332	Inline icon support in help markdown
+gastrolog-58bc	333	Set up React Compiler and remove redundant memoization
+gastrolog-xkua	334	Tighten up frontend to modern React standards
+gastrolog-1gys	335	Fix ESLint/TypeScript warnings across the frontend
+frontend-on3c	336	Remove useless render-time clock from ResultsToolbar
+backend-6ccf	337	Storage stat should use actual disk bytes, not logical bytes
+gastrolog-2dz1	338	Investigate Windows support
+frontend-1plb	339	Clickable example values in settings form inputs
+gastrolog-5qwy	340	Search loads infinite rows when expression is empty
+gastrolog-5kbn	341	Bare token search fails for IP addresses and other dotted/numeric values
+gastrolog-3gao	342	Clickable syntax-highlighted segments to populate search bar
+gastrolog-4sao	343	React Doctor: achieve pristine frontend codebase
+gastrolog-1jyy	344	Fix setState in useEffect causing cascading renders
+gastrolog-1wdn	345	Fix unsupported value blocks in try/catch for React Compiler
+gastrolog-5uz9	346	Fix derived state computed in useEffect instead of during render
+gastrolog-3svz	347	Replace array index keys with stable unique identifiers
+gastrolog-raat	348	Add role attributes to clickable non-interactive elements
+gastrolog-1cuk	349	Add keyboard event listeners to clickable non-interactive elements
+gastrolog-67k5	350	Consolidate excessive useState calls with useReducer
+gastrolog-2tfc	351	Break up large components (>300 lines) into smaller focused components
+gastrolog-2zu4	352	Reduce multiple setState calls in single useEffect
+gastrolog-48xn	353	Move useEffect logic simulating event handlers to actual event handlers
+gastrolog-5mot	354	Fix useState initialized from props that should stay in sync
+gastrolog-4fyn	355	Use functional setState updates to avoid stale closures
+gastrolog-60fv	356	Associate form labels with their controls
+gastrolog-2tcn	357	Remove dangerouslySetInnerHTML usage in Mermaid component
+gastrolog-4dh7	358	Clean up unused exports and types
+gastrolog-13su	359	Fix duplicate export in App.tsx
+gastrolog-3ted	360	Add rate limiting on auth endpoints
+gastrolog-6a0x	361	Implement token revocation and logout
+gastrolog-13hy	362	Enforce TLS MinVersion and cipher suites in cert manager
+gastrolog-2z1d	363	Reduce token lifetime and add idle timeout
+gastrolog-5rqs	364	Add max lifetime for Follow streams
+gastrolog-40ff	365	Add max query expression length
+gastrolog-5wer	366	Add max histogram bucket count
+gastrolog-4wez	367	Add HTTP security headers
+gastrolog-1jy2	368	Consider encrypted-at-rest for JWT secret in config store
+gastrolog-2o36	369	Document pprof endpoint security
+gastrolog-5or5	370	Sanitize JSON parse errors in HTTP ingester responses
+gastrolog-16ha	371	Support renaming entities with surrogate keys
+frontend-5wjl	372	Max Concurrent Jobs accepts 0 without validation
+gastrolog-3845	373	User preferences dialog accessible from user menu
+gastrolog-1z2d	374	Support running without authentication
+gastrolog-5dlf	375	Setup wizard: smarter directory suggestions
+gastrolog-5byu	376	Detail panel key-value columns are baseline-misaligned
+frontend-ylo6	377	Toast notifications have poor readability due to color usage
+frontend-4wl9	378	Settings forms reject empty name instead of using placeholder default
+gastrolog-1qtj	379	Reorganize help topics to follow data flow and add search
+frontend-50x3	380	Rename 'Routing' to 'Filtering' in help and UI
+gastrolog-3ftt	381	Tiered storage: auto-migrate chunks between stores based on policy
+gastrolog-4yln	382	Settings: make cross-referenced entities clickable
+gastrolog-4hes	383	Standardize close button (X-in-circle) across all dialog boxes
+gastrolog-1ela	384	Expired token shows error toast instead of redirecting to login
+gastrolog-wl16	385	Design result presentation for aggregation queries
+gastrolog-1upl	386	Add migrate action to store retention bindings
+gastrolog-1oep	387	Design pipe-based query transformation pipeline
+gastrolog-2ytb	388	Comparison operators in query language (>, <, >=, <=, !=)
+gastrolog-riyq	389	Show extracted key-value pairs in record detail view
+gastrolog-4do9	390	Replace custom histogram with pipeline-powered stats query
+gastrolog-539r	391	Pipeline parser: lexer additions, expression parser, pipe grammar
+gastrolog-49gc	392	Expression evaluator for pipeline operators
+gastrolog-63b9	393	Aggregation engine: stats operator execution
+gastrolog-5g1c	394	Pipeline API: protobuf changes and Connect handler
+gastrolog-4mih	395	Frontend tokenizer refactor: recursive descent classifier with pipe support
+gastrolog-4hsm	396	Serve tokenizer keyword sets from the backend
+gastrolog-56gb	397	Auto-refresh for pipeline stats queries
+gastrolog-25ba	398	Comparison operators (>=, <, etc.) skip value check on sealed chunks
+gastrolog-5m8f	399	Add help topics for pipeline queries
+gastrolog-pkfo	400	Steady real memory growth during repeated pipeline stats queries
+gastrolog-1tui	401	Slim down header stats to CPU, memory, and storage
+gastrolog-2vr0	402	Self-monitoring ingester for internal metrics
+gastrolog-5zg7	403	Detail panel: unified table layout
+gastrolog-5686	404	Stats pipeline cannot reference fields from raw log text
+gastrolog-jp94	405	Charts drop to zero on empty bins
+gastrolog-500m	406	Proactive JWT refresh to prevent token-expired toasts
+gastrolog-4r8s	407	Zstd encoder accumulates unbounded history buffers
+gastrolog-32t9	408	Brotli response compression causes ~250MB allocation churn from sync.Pool GC eviction
+gastrolog-5paj	409	Pipeline operators: eval, sort, head, parse, rename, fields
+gastrolog-otit	410	Pipeline scalar functions
+gastrolog-2hu3	411	Pipeline aggregation functions
+gastrolog-4fsn	412	Pipeline visualizations
+gastrolog-ld06	413	Pipeline expression operators: modulo, bitwise, unary, comparison
+gastrolog-j08a	414	TimeSeriesChart clips negative Y values to zero
+gastrolog-64y7	415	Pipeline visualizations: charting library and additional chart types
+gastrolog-519l	416	Pipeline record operators only see explicit attributes, not extracted fields
+gastrolog-5asa	417	Cancel button for long-running pipeline queries
+gastrolog-1gg0	418	Pipeline operators: tail and slice
+gastrolog-1nsm	419	Follow mode: cap accumulated records with a configurable sliding window
+gastrolog-1zbs	420	Support polling/auto-refresh for filter queries (not just pipelines)
+gastrolog-1ugn	421	Expired token errors shown as toasts when tab regains focus after being backgrounded
+gastrolog-2yo4	422	Empty inputs with placeholder defaults rejected instead of falling back to defaults
+gastrolog-2jjm	423	Ingester default values are duplicated between frontend placeholders and backend constants
+gastrolog-2b72	424	Add `gastrolog prime` CLI command for AI agent logging guidance
+gastrolog-4z0k	425	Add pipeline autocomplete suggestions
+gastrolog-3gbd	426	eval pipe: function calls not highlighted correctly
+gastrolog-55wp	427	Pipeline `lookup` operator for field enrichment (GeoIP, custom tables, etc.)
+gastrolog-4i3q	428	Pipeline `lookup` with CSV/static tables
+gastrolog-2tbd	429	ASN lookup table (MaxMind MMDB)
+gastrolog-5yv9	430	Reverse DNS lookup table
+gastrolog-4k8a	431	User-agent parsing lookup table
+gastrolog-67ac	432	Threat intelligence lookup table
+gastrolog-30ef	433	Additional pipeline result visualizations
+gastrolog-59k3	434	World map / choropleth visualization
+gastrolog-1yix	435	Scatter plot visualization
+gastrolog-1048	436	Line chart visualization
+gastrolog-u86v	437	Pie / donut chart visualization
+gastrolog-fxaa	438	Heatmap visualization
+gastrolog-5flh	439	Sankey / flow diagram visualization
+gastrolog-h33w	440	Migrate from visx to Apache ECharts
+gastrolog-3c6g	441	Fix golangci-lint cognitive complexity and nesting warnings (91 issues)
+gastrolog-3fcy	442	fix: histogram double animation on search
+gastrolog-2d3m	443	feat: Docker Compose integration test environment for ingesters
+gastrolog-pcgz	444	feat: reintroduce JSON config as bootstrap-only feature
+gastrolog-2524	445	feat: expand compression support on ingesters
+gastrolog-j9oq	446	Investigate S3 and Azure Blob Storage for slow, cheap chunk storage
+gastrolog-1r8t	447	SQLite database lookup table
+gastrolog-khtm	448	HTTP API lookup table
+gastrolog-674s	449	JSON file lookup table
+gastrolog-5ovr	450	CIDR/subnet lookup table
+gastrolog-23zd	451	GraphQL API lookup table
+gastrolog-254f	452	Backend-driven field discovery via GetFields RPC
+gastrolog-sg6s	453	Pipeline queries limited to 100 records by proto-level pagination limit
+gastrolog-5nw6	454	Pipeline queries limited to 100 records by proto-level pagination limit
+gastrolog-6nae	455	Fix eval string literals, input performance, pipeline defaults, and Enter key behavior
+gastrolog-3efr	456	Auto-format pipe queries and format button
+gastrolog-5611	457	Improve pipeline operator parser test coverage
+gastrolog-5fvs	458	Pipeline without visualizer should return records, not raw table
+gastrolog-2k6g	459	GeoIP lookup table (MaxMind MMDB)
+gastrolog-4rqq	460	Toast/notification system for backend feedback
+gastrolog-40t4	461	Validate GeoIP MMDB path on save
+gastrolog-4oyc	462	Download MaxMind databases via permalinks instead of manual file paths
+gastrolog-4fta	463	Replace memory config store with SQLite :memory: mode
+gastrolog-33b6	464	Pipeline ingest loop into digest and write stages
+gastrolog-268c	465	Investigate multiple active chunks per store for parallel writes
+gastrolog-4nej	466	Config poll causes chart remounts every 10s, resetting interactive state
+gastrolog-wq6f	467	Time range buttons collapse multi-line queries into one line
+gastrolog-rgs4	468	Replace heuristic chart selection with explicit visualization operators
+gastrolog-g1b8	469	Support # comments in query language
+gastrolog-6g8f	470	Collapsible query input area
+gastrolog-41j5	471	Expand internal metrics ingester with per-store log records and configurable intervals
+gastrolog-11fu	472	Clean up 345 ESLint warnings in frontend
+gastrolog-190j	473	Move query syntax highlighting from frontend to backend, delete queryTokenizer.ts
+gastrolog-3fmy	474	fix: scatter map zoom/pan glitches — canvas tearing and geo/scatter desync
+gastrolog-46ys	475	Raft log-backed config persistence
+gastrolog-2dpp	476	Define config command types and serialization
+gastrolog-16pv	477	Implement config FSM
+gastrolog-2ply	478	Append-only command log (WAL) for config persistence
+gastrolog-2xdo	479	Config snapshot and log compaction
+gastrolog-35rw	480	config.Store wrapper over Raft FSM
+gastrolog-53j1	481	Post-commit orchestrator notification model
+gastrolog-e1ig	482	Raft consensus integration
+gastrolog-5ttr	483	Rename log data stores to vaults across the entire stack
+gastrolog-5foe	484	Multi-node clustering
+gastrolog-1884	485	Decide node-to-node authentication strategy
+gastrolog-4nf9	486	Config CLI (gastrolog config subcommand tree)
+gastrolog-655r	487	Wire raftstore into server startup (replace SQLite)
+gastrolog-5n23	488	Skip wizard requires two clicks: first navigates to /setup, second to /search
+gastrolog-3wer	489	Filter expression placeholder not used as default value
+gastrolog-25z9	490	Add node ID to vault definitions for multi-node Raft support
+gastrolog-4n43	491	Remove SQLite config store backend
+gastrolog-4b2e	492	Raft log/snapshot versioning strategy for rolling upgrades
+gastrolog-55lz	493	Expose petname generator endpoint
+gastrolog-62g4	494	Setup wizard redirects back to step 1 after completion
+gastrolog-2qwy	495	Promote NodeInfo from key-value name lookup to node configuration object
+gastrolog-3r87	496	Refactor server config CLI to use structured settings object
+gastrolog-3n3h	497	Follower nodes exit with code 1 on SIGINT shutdown
+gastrolog-57m4	498	Cluster overview panel
+gastrolog-1pqh	499	Node settings panel
+gastrolog-2i4l	500	Display node affinity on vaults and ingesters
+gastrolog-3vzf	501	Node selection when creating or editing vaults and ingesters
+gastrolog-1nq7	502	Cross-node ingest routing (fan-forward)
+gastrolog-676b	503	Cluster quorum wait blocks ingestion startup
+gastrolog-2f04	504	File vault deletion removes directory on wrong node
+gastrolog-4oc3	505	Replace frontend config polling with push-based updates
+gastrolog-4lq9	506	Add route entity for log routing configuration
+gastrolog-50u6	507	Cross-node record forwarding for routed data
+gastrolog-4pob	508	Cluster-wide node stats aggregation
+gastrolog-1zpo	509	Distribute user-uploaded lookup tables across cluster nodes
+gastrolog-npef	510	Extend explain plan for distributed queries and pipelines
+gastrolog-5xsa	511	Enrich backend log messages with entity names and IDs
+gastrolog-382d	512	Support voteless cluster nodes for forwarders/agents
+gastrolog-5wn9	513	Cluster broadcast system for peer-to-peer messaging
+gastrolog-1f1t	514	Frontend architecture audit: reduce duplication, extract components, standardize patterns
+gastrolog-49bb	515	Replace two-step type selection with dropdown menu on Add buttons
+gastrolog-3ejf	516	Help system: add cluster documentation and missing help topic links
+gastrolog-6b20	517	Broadcast active jobs across cluster nodes
+gastrolog-588j	518	Deduplicate search results across vaults using ingest_ts + ingester_id
+gastrolog-3fe6	519	API: promote standalone server to cluster leader
+gastrolog-41ai	520	API: join existing cluster at runtime
+gastrolog-1333	521	Cluster-aware visibility across all UI surfaces
+gastrolog-2gj6	522	Inspector rework: togglable node/entity organization
+gastrolog-68eg	523	Forwarded records skip post-seal work (compression + indexing)
+gastrolog-3n76	524	Fix react-doctor regression: 84 → target 96+
+gastrolog-4ah3	525	Refactor main.go into internal/app composition root
+gastrolog-3epu	526	Update README with clustering setup and current feature set
+gastrolog-cc14	527	Settle on a convention for entity filtering in queries
+gastrolog-54ml	528	S3, Azure Blob Store, and GCS vault types
+gastrolog-5ecx	529	Expand storage help with routing, rotation/retention strategies, and cold storage guidance
+gastrolog-66ig	530	MQTT subscribing ingester
+gastrolog-5l2m	531	Add 'Test connection' button to ingester config panels
+gastrolog-baep	532	HTTPS port collides with cluster gRPC on default settings
+gastrolog-294i	533	Cluster leader election events not logged on surviving nodes
+gastrolog-xfx3	534	Rethink click interactions on log records
+gastrolog-33xi	535	Details pane sluggish with large JSON messages
+gastrolog-5euo	536	Internal slog ingester: capture GastroLog's own logs into the pipeline
+gastrolog-2wlf	537	Fix react-doctor audit warnings (87 → 95+)
+gastrolog-3zju	538	Backend code quality improvements
+gastrolog-j1dr	539	Convert panic in NewOrchestrator to returned error
+gastrolog-1e3d	540	Convert panic in findGroup to returned error
+gastrolog-3i89	541	Add context timeouts to config store loads in server.go
+gastrolog-3beu	542	Reduce mutex scope in chunk manager doAppend
+gastrolog-5xpf	543	Make broadcast subscriber dispatch async
+gastrolog-5gnv	544	Use errors.Join in mmapCursor.Close
+gastrolog-h6as	545	Extract ingester type registry to avoid hardcoded switch
+gastrolog-3faz	546	Protect record forwarder backoff state from data race
+gastrolog-5z1d	547	Add error wrapping to bare returns in chunk/file
+gastrolog-2jt4	548	Document notify.Signal.C() contract and add concurrency tests
+gastrolog-3pqh	549	Add tests for app.Run startup sequence
+gastrolog-2w1h	550	Add tests for configDispatcher error paths
+gastrolog-32ks	551	Add sysmetrics edge case tests
+gastrolog-5qcf	552	Add t.Parallel to independent subtests across backend
+gastrolog-26rw	553	Replace time.Sleep waits with proper synchronization in tests
+gastrolog-lvo1	554	Add benchmarks for hot paths: scanner, KV lookups, tokenization
+gastrolog-2lyn	555	Add error path tests for server, orchestrator, and ingesters
+gastrolog-3ke2	556	Add cluster failure scenario tests
+gastrolog-3tw2	557	Make QueryServer.remoteSearcher and VaultServer.remoteForwarder constructor params
+gastrolog-3qsh	558	Deduplicate ingester ParamDefaults registration
+gastrolog-2she	559	Frontend code quality improvements
+gastrolog-dv8e	560	Fix stale closure in useSearch useCallback
+gastrolog-600g	561	Fix stale closure in useFollow connectStream
+gastrolog-3qaz	562	Fix React Compiler blocker in SetupWizard try/catch
+gastrolog-1yzy	563	Lazy-load Mermaid library (481KB eager load)
+gastrolog-5xs8	564	Decompose SearchView.tsx (1,201 lines) into focused components
+gastrolog-5a5r	565	Add list virtualization for log entries
+gastrolog-4ozu	566	Add role and keyboard handlers to clickable non-interactive elements
+gastrolog-1s3t	567	Extract shared severity constants
+gastrolog-4xqi	568	Type TanStack Router search params to eliminate as-any casts
+gastrolog-9v8d	569	Fix useState initialized from props in TimeRangePicker
+gastrolog-3bbu	570	Reduce prop drilling in DetailSidebar and SearchSidebar
+gastrolog-3twz	571	Add form label associations (htmlFor/id) to FormField
+gastrolog-2bcn	572	Memoize aggregateFields call in SearchView
+gastrolog-3h62	573	Use Promise.all for parallel awaits in SetupWizard
+gastrolog-5e91	574	Break down large components flagged by react-doctor
+gastrolog-2g10	575	Convert high-useState components to useReducer
+gastrolog-4rw4	576	Extract inline render functions in HelpDialog
+gastrolog-5572	577	Clean up unused exports and types
+gastrolog-5jx0	578	Add MSW mock server for API hook testing
+gastrolog-1xzc	579	Add tests for SearchView core user flows
+gastrolog-14c5	580	Add tests for settings pages
+gastrolog-5r8a	581	Replace CSS class assertions with behavior checks in tests
+gastrolog-4gdq	582	Add tests for untested hooks (16 of 23 untested)
+gastrolog-5kyze	583	Add keyboard and accessibility tests
+gastrolog-4egsn	584	Cross-node vault transfers
+gastrolog-3uxo3	585	Volume histogram caps at 1M records, producing misleading single-bar display
+gastrolog-5sija	586	Histogram stacked bars have rounded corners on all segments
+gastrolog-4nd2u	587	Automated vault migration on node reassignment
+gastrolog-4xvxr	588	Vault paths should resolve relative to node home, not process CWD
+gastrolog-3o2w7	589	Vault timeline: use Gantt-style swimlanes for overlapping chunks
+gastrolog-p77zv	590	GetStats and pipeline queries don't fan out to remote nodes
+gastrolog-280mu	591	Lightweight cross-node volume histogram fan-out
+gastrolog-fqt6d	592	Optimize matchesSingleToken to use IterTokens with early exit
+gastrolog-20qmw	593	Replace automatic dedup with explicit | dedup pipeline operator
+gastrolog-2o4n7	594	Histogram ignores query filter — shows all severity levels even when level= filter is active
+gastrolog-1nb1e	595	Merge heap and stream interleaving sort on IngestTS instead of WriteTS
+gastrolog-4vmu3	596	CPU percentage wildly inflated due to shared singleton tracker
+gastrolog-18cp0	597	Follow mode broken in cross-node cluster (only polls local vaults)
+gastrolog-6d8x5	598	Audit and fix all cross-node operations; add cluster-aware review agent
+gastrolog-3lsvz	599	GetJob RPC only queries local node
+gastrolog-1dva0	600	Non-distributive aggregations produce wrong results in multi-node clusters
+gastrolog-1muk1	601	Add multi-node integration test harness
+gastrolog-4fygy	602	Vault admin RPCs don't forward to remote nodes
+gastrolog-30t0k	603	ListIngesters and GetIngesterStatus show incomplete data for remote ingesters
+gastrolog-4ngpf	604	GetVault returns 404 for remote vaults
+gastrolog-1a17l	605	Audit all backend features for multi-node test coverage
+gastrolog-63dq3	606	Per-route stats in routes inspector
+gastrolog-51k48	607	Cross-node query forwarding fails for values with glob metacharacters
+gastrolog-5y487	608	File upload and distribution for lookup tables
+gastrolog-21ong	609	Migrate MMDB to lookup file management system
+gastrolog-4ke2j	610	CLI: add missing commands for routes, managed files, jobs, vault ops, and cluster management
+gastrolog-3tp2n	611	Fix premature routing stats increment and silent write errors
+gastrolog-1q4e7	612	Forward records fail during startup causing silent 2-minute buffering
+gastrolog-2pwkn	613	Intermittent forwarded record loss on cluster restart
+gastrolog-21imb	614	Channel pressure watchdog with threshold-crossing alerts
+gastrolog-3ksc8	615	Unify local and remote node stats layout in inspector
+gastrolog-33z6w	616	Top bar stats: aggregate across all nodes with per-node tooltip breakdown
+gastrolog-cak0u	617	Evaluate gossip protocol for stats dissemination
+gastrolog-1ld3y	618	Separate MaxMind auto-download from lookup settings
+gastrolog-530q0	619	Managed files and MaxMind config lost on Raft snapshot restore
+gastrolog-5udzd	620	Help: break out visualization docs and document operator types
+gastrolog-1xxu8	621	Document quorum loss behavior and surface read-only state in UI
+gastrolog-30qjn	622	Research: CLI recover command for quorum-loss recovery
+gastrolog-p47sc	623	Delete vault should optionally preserve data files
+gastrolog-1b4lp	624	Fix Docker Compose example: use 3-node cluster instead of 2-node
+gastrolog-1ewoe	625	Settings push updates not triggering for some newer pages
+gastrolog-2owhb	626	Enhance gastrolog prime for machine-readable AI agent consumption
+gastrolog-52qlq	627	Add CLI login command for remote authentication
+gastrolog-376jc	628	Refactor oversized functions and components
+gastrolog-e83bg	629	Add --vaults flag to override default vault storage directory
+gastrolog-1wctd	630	Vault form allows saving retention rules with no policy selected
+gastrolog-5ws1s	631	Docker Compose integration test environment for cloud storage vaults
+gastrolog-4bjye	632	BlobStore interface and S3/Azure/GCS implementations
+gastrolog-4ihux	633	Cloud chunk blob format
+gastrolog-6c4vy	634	Cloud chunk manager (sealed-only vault type)
+gastrolog-fh9dv	635	Archive retention action for cloud vault migration
+gastrolog-37y0o	636	Cloud vault settings UI
+gastrolog-tsmp0	637	Audit and sort all user-facing lists in the frontend
+gastrolog-bchj1	638	Validate duplicate retention policy in migrate rules
+gastrolog-1f3jp	639	Retention-triggered migration via routes instead of direct vault destination
+gastrolog-5o7bl	640	Search and Explain RPCs ignore vault_id filter for remote vaults
+gastrolog-4vo3d	641	Config mutations must return updated config for instant UI updates
+gastrolog-4fz8x	642	Cloud vault cursor does not support Seek
+gastrolog-40lwe	643	Cross-link settings and inspector views for entities
+gastrolog-35jvw	644	Replace timer-based config suppression with deterministic cache invalidation
+gastrolog-32ldm	645	Timestamp field equality matching broken by precision mismatch
+gastrolog-5s9ky	646	Migrate frontend timestamp handling to Temporal API
+gastrolog-5rp5s	647	bug: Test Connection fails on running listener ingesters
+gastrolog-5lp4o	648	Reject duplicate entity names in config mutations
+gastrolog-2qk0g	649	Replace abandoned go-relp library with in-house RELP protocol implementation
+gastrolog-34bte	650	Support ordering search results by SourceTS and IngestTS
+gastrolog-2n697	651	Embed source and ingest TS indexes in GLCB cloud blob format
+gastrolog-anxdn	652	Per-vault configurable index types
+gastrolog-5laln	653	Export search results into a vault
+gastrolog-653e7	654	Ingest-time record enrichment via pipeline transforms on routes
+gastrolog-58rgj	655	searchPipelineGlobal omits histogram for non-table results
+gastrolog-stv2f	656	Sequential remote vault fetching in collectRemote
+gastrolog-1cngm	657	Histogram bucket sort overflows on 32-bit int
+gastrolog-3jvo8	658	forwardRemote under exclusive lock has no timeout
+gastrolog-1xhcv	659	avg() merge fallback silently sums instead of erroring
+gastrolog-64vz9	660	NewConfigServer has 11 positional parameters
+gastrolog-48lsm	661	tail/slice pipelines materialize all records into heap
+gastrolog-3piph	662	Kafka ingester tight-loops on fetch errors with no backoff
+gastrolog-5lrwm	663	Handle archived cloud blobs gracefully (S3 Glacier + Azure Archive)
+gastrolog-3c0a6	664	Vault rechunking — repack sealed chunks into different sizes
+gastrolog-5mzlf	665	Timestamp restructuring: IngestTS as primary query timestamp
+gastrolog-1enrp	666	B+ tree file index implementation
+gastrolog-3trcd	667	Active chunk B+ tree indexing
+gastrolog-5sabn	668	Query engine: switch primary timestamp to IngestTS
+gastrolog-1x03d	669	Rename StartTS/EndTS to WriteStart/WriteEnd
+gastrolog-23pka	670	Demote WriteTS to chunk-local
+gastrolog-5rowk	671	Frontend quality audit: accessibility, theming, performance, responsive
+gastrolog-23au4	672	Ghost text contrast ratio ~1.2:1 fails WCAG A
+gastrolog-sjcor	673	Muted text contrast ratio ~2.8:1 fails WCAG AA
+gastrolog-4zo3z	674	Hard-coded Tailwind red/green colors bypass theme system
+gastrolog-5xer6	675	Mermaid diagram colors are Observatory-only
+gastrolog-32i33	676	Missing text-on-copper semantic token
+gastrolog-3zs1m	677	Missing light-mode variants on copper buttons
+gastrolog-4f5bh	678	ECharts hard-coded RGBA fallbacks don't adapt to palettes
+gastrolog-60atu	679	Missing aria-labels on interactive controls
+gastrolog-2gue2	680	Sidebar width transitions cause layout thrashing
+gastrolog-4fuy9	681	Non-passive event listeners may block compositor
+gastrolog-5hjxm	682	pointer-events-none disabled pattern breaks keyboard a11y
+gastrolog-58hz8	683	ExpandableCard header missing role='button'
+gastrolog-2q8sc	684	Skip link and main.css use hard-coded colors
+gastrolog-4l01n	685	useMemo usage violates React Compiler rule
+gastrolog-3us9u	686	Dialog padding doesn't scale for mobile
+gastrolog-1sajy	687	Toast max-width exceeds small phone viewports
+gastrolog-5h4h1	688	UserMenu dropdown min-width overflows narrow viewports
+gastrolog-vh4za	689	Modal overlay uses hard-coded black regardless of palette
+gastrolog-1taqq	690	Ternary operator instead of useThemeClass() helper
+gastrolog-1gjc5	691	Fixed-width numeric inputs don't scale for mobile
+gastrolog-69o10	692	CSV table max-width truncates content unnecessarily
+gastrolog-5v31r	693	ExplainPanel predicate display too narrow on tablets
+gastrolog-5nuw6	694	Settings/Inspector sidebar needs responsive collapse
+gastrolog-1qodp	695	backdrop-blur on opaque badge is unnecessary
+gastrolog-65b6h	696	Semantic span role='button' should be actual button elements
+gastrolog-47x7m	697	Missing will-change on sidebar animations
+gastrolog-5203q	698	Box-shadow on toasts multiplies with count
+gastrolog-5ru4n	699	rounded-full on small icon buttons feels inconsistent
+gastrolog-279bp	700	Hero-sized 3.5em on single-value display
+gastrolog-28u5b	701	'Waiting for data...' lacks context
+gastrolog-4q8ya	702	DetailPanel w-[1%] key column trick is fragile
+gastrolog-34jtq	703	Auth page missing explicit mobile min-height
+gastrolog-5dkov	704	HelpDialog SVG toggle lacks proper focus styling
+gastrolog-49sgr	705	Design system normalization: severity contrast, validation colors, spacing
+gastrolog-je5y2	706	text-white on severity toggle buttons fails WCAG on 8/10 palettes
+gastrolog-1mzf3	707	Validation errors use text-amber-500 instead of design system severity-warn
+gastrolog-59ckx	708	Arbitrary padding values in QueryInput and QueryBar
+gastrolog-4253x	709	Display timestamp matching order= directive in search results
+gastrolog-5ff4z	710	Unify vault types: file vaults with selectable sealed chunk backing (local/S3/GCS/Azure)
+gastrolog-3d5fy	711	Vault replication across cluster nodes
+gastrolog-2x50r	712	Convert ForwardSearch from unary to server-streaming RPC
+gastrolog-3ufzd	713	Restrict JWT secret visibility, add regenerate button
+gastrolog-8t1yz	714	Cache cloud chunk metadata in local B+ tree index
+gastrolog-4i0j8	715	LRU cache for cloud chunk metadata instead of unbounded in-memory map
+gastrolog-3agum	716	Replace batched ForwardRecords with client-streaming RPC
+gastrolog-5co64	717	Persistent system alerts indicator in UI
+gastrolog-395c3	718	Make index building configurable per vault
+gastrolog-kpej3	719	Vault inspector: show cloud-relevant info instead of index status for cloud chunks
+gastrolog-20swg	720	Coordinate chunk lifecycle with index builds to prevent races
+gastrolog-12ghz	721	Merge index building into chunk manager as pluggable builders
+gastrolog-3jbov	722	Scatterbox ingester: deterministic test signal generator
+gastrolog-5mkc4	723	Histogram shows wrong distribution for cloud-backed chunks
+gastrolog-pxo3e	724	Investigate data gaps in high-throughput ingest pipeline
+gastrolog-23vth	725	Cloud chunk search returns incomplete results (gaps in data)
+gastrolog-43q5z	726	Virtual scroll list shows gaps in records that don't exist in the data
+gastrolog-4uars	727	Histogram interpolation for cloud chunks creates phantom records outside visible data
+gastrolog-22tmb	728	Histogram: visually distinguish interpolated (cloud) vs exact (local) record counts
+gastrolog-6mg4n	729	Comprehensive fuzz testing across all binary parsers, codecs, and input handlers
+gastrolog-wkyv3	730	Security review: authentication, authorization, and input validation across backend
+gastrolog-1sit7	731	CLI query command with agent-friendly output formats
+gastrolog-4krjd	732	MCP server interface for AI agent integration
+gastrolog-16ne9	733	Memory leak: mmap'd TS index cache files never unmapped
+gastrolog-1tsf4	734	Globe visualizer for geo-IP log data
+gastrolog-1x5ox	735	Use protocol-provided timestamps as IngestTS where trustworthy
+gastrolog-3y3j3	736	Search resets to 0 rows after scrolling ~7-8K records
+gastrolog-3w2x5	737	Infinite scroll runs autonomously without user interaction
+gastrolog-3kug5	738	Help dialog unusable while system status heartbeat is polling
+gastrolog-508am	739	Replace system status polling with server-push stream
+gastrolog-4xqag	740	Allow creating vaults, ingesters, and routes in a disabled state
+gastrolog-5ys6l	741	Move Enabled toggle to top of route settings form
+gastrolog-x2elu	742	Add Playwright end-to-end tests for the frontend
+gastrolog-65i17	743	Switch Docker base image from scratch to busybox
+gastrolog-1psp9	744	Fix resize bar and scrollbar colors not updating on theme switch
+gastrolog-lvfjm	745	Expandable card triangle indicator always black regardless of theme
+gastrolog-1iez1	746	Memory vault chunks don't build indexes after sealing
+gastrolog-24gsl	747	Enforce cluster-aware routing strategy for all RPCs
+gastrolog-2to7r	748	E2E: Playwright test coverage expansion
+gastrolog-ufp3f	749	Cluster join info shows port-only address, breaks cross-host joins
+gastrolog-38tzr	750	E2E: Test file uploads and management
+gastrolog-ftyjd	751	E2E: Test certificate management
+gastrolog-6da4x	752	E2E: Test cluster settings tabs (Cluster + Nodes)
+gastrolog-4a08t	753	E2E: Test lookup table management
+gastrolog-4ynbb	754	E2E: Test user management
+gastrolog-mingv	755	E2E: Test explain plan
+gastrolog-5mrmn	756	E2E: Strengthen follow mode tests
+gastrolog-3swfy	757	E2E: Test stats bar tooltips
+gastrolog-2ip1b	758	E2E: Test event identity
+gastrolog-37lxp	759	E2E: Test histogram tooltips and time span selection
+gastrolog-5hhp3	760	E2E: Test settings/inspector cross-navigation via heartbeat and cog icons
+gastrolog-2q7dv	761	E2E: Test exporting query results
+gastrolog-3gylm	762	E2E: Test pipeline operators
+gastrolog-4xu88	763	E2E: Test left/right collapsible pane interactions
+gastrolog-1op0n	764	E2E: Test help links in settings and inspector point to correct pages
+gastrolog-1yzy2	765	E2E: Test query history and saved queries
+gastrolog-5pdlh	766	E2E: Test search sidebar filters (severity, time range, vault selector)
+gastrolog-psw6z	767	E2E: Test log entry field interactions (click-to-filter, copy)
+gastrolog-16xj3	768	E2E: Test URL-driven state and deep linking
+gastrolog-qowgw	769	E2E: Test keyboard shortcuts
+gastrolog-sa2di	770	E2E: Test error states and validation
+gastrolog-2m5w5	771	E2E: Test rotation and retention policy editing and validation
+gastrolog-47b4o	772	E2E: Test pipeline result visualizations (chart types, table toggle)
+gastrolog-a9f1w	773	E2E: Test auth flows beyond login (password change, roles, session expiry)
+gastrolog-5iji6	774	E2E: Test inspector jobs and route stats tabs
+gastrolog-4hmc7	775	E2E: Test cross-node config push propagation
+gastrolog-4bc18	776	Logout should revoke only the current refresh token, not all sessions
+gastrolog-2ntms	777	Logout should revoke only the current refresh token, not all sessions
+gastrolog-5ah7i	778	Tiered Storage
+gastrolog-5e85x	779	Programmable Ingestion
+gastrolog-4xrea	780	Query Language Extensions
+gastrolog-3py6z	781	Traces and Logs Unification
+gastrolog-2xz7r	782	UI as Instrument
+gastrolog-4rnhv	783	Collaboration
+gastrolog-1icuc	784	Security and Compliance
+gastrolog-qzcaf	785	Anomaly Detection
+gastrolog-5bm6o	786	Multi-Tenancy
+gastrolog-57evv	787	Self-Healing Cluster
+gastrolog-35qho	788	CLI Enhancements
+gastrolog-1q3md	789	Define storage types and areas in proto + config
+gastrolog-4w5ep	790	Tier chain configuration model
+gastrolog-ihnz2	791	Tier interface: active chunk + sealed chunks + rotation + retention per tier
+gastrolog-3i9tp	792	Memory tier backend (extract from current memory vault)
+gastrolog-2z217	793	Local tier backend (extract from current file vault)
+gastrolog-449as	794	S3 tier backend (active chunk on local disk, sealed in S3)
+gastrolog-5x5i9	795	GCS tier backend
+gastrolog-31mwr	796	R2 tier backend
+gastrolog-4922l	797	Archival tier backend (Glacier/Archive storage class transitions)
+gastrolog-4ymx6	798	Per-tier primary election
+gastrolog-1z1zv	799	Memory tier replication (write-mirror to secondary)
+gastrolog-5jylb	800	File tier replication (sealed chunk copy to secondary)
+gastrolog-21svh	801	Inter-tier record streaming (primary-to-primary)
+gastrolog-4xeh4	802	Ack-gated ingestion (optional per-ingester durability confirmation)
+gastrolog-ui851	803	Time-based tier transition policy
+gastrolog-65amg	804	Size-based tier transition policy
+gastrolog-31hep	805	Budget-based tier transition policy
+gastrolog-5c91l	806	Access-based tier transition policy
+gastrolog-3uk6y	807	Cross-tier query fan-out (progressive results)
+gastrolog-5c2bm	808	On-demand promotion (cold to warm cache fetch)
+gastrolog-3o4n2	809	Warm cache eviction
+gastrolog-r9xet	810	Research: chunk metadata storage at scale (Raft vs gossip vs hybrid)
+gastrolog-2bt55	811	Migrate existing vault types to tier chain model
+gastrolog-6cjil	812	Lookup stage for route pipelines
+gastrolog-5u31p	813	Sampling stage (per-severity percentage, runtime adjustable)
+gastrolog-1jznw	814	Sample rate annotation field on records
+gastrolog-5uomj	815	Sample-aware aggregation (extrapolate in stats queries)
+gastrolog-3tmbz	816	Route forking (branch to parallel paths)
+gastrolog-20ugy	817	Route-by-field stage (dynamic destination based on field value)
+gastrolog-1a0yt	818	Visual route editor: stage card picker
+gastrolog-o4uco	819	Visual route editor: card configuration forms
+gastrolog-1ofhs	820	Visual route editor: flow connections and fork visualization
+gastrolog-1wjzz	821	Visual route editor: pipeline syntax preview
+gastrolog-1wn83	822	Route pipeline execution engine
+gastrolog-5ru25	823	inline_stats operator
+gastrolog-1jjpm	824	let statement for named intermediate results
+gastrolog-4apvu	825	let execution engine
+gastrolog-8vtg2	826	Computed virtual columns: definition and config persistence
+gastrolog-46ddw	827	Computed virtual columns: query-time evaluation
+gastrolog-2tlh6	828	Timeline operator
+gastrolog-5d3ag	829	Saved query poll interval (auto-refresh)
+gastrolog-6der9	830	Dashboard view (collection of saved queries as panels)
+gastrolog-3on83	831	Span field detection (trace_id, span_id, parent_span_id, duration)
+gastrolog-51rf8	832	Waterfall diagram renderer
+gastrolog-17r6l	833	Automatic result shape switching (log list vs waterfall)
+gastrolog-cng4h	834	Implicit time-window correlation
+gastrolog-350wn	835	Span parent-child index
+gastrolog-1qj8r	836	children query operator
+gastrolog-3emoj	837	critical_path query operator
+gastrolog-5d0bz	838	Comprehensive keyboard shortcut system
+gastrolog-vtoui	839	Record pinning in detail panel
+gastrolog-42sjr	840	Record diffing (side-by-side comparison)
+gastrolog-z67sj	841	Record annotation (attach notes)
+gastrolog-g49xz	842	Workspace persistence across page reloads
+gastrolog-4nyjd	843	Investigation model (query + time range + records + annotations)
+gastrolog-vnu5c	844	Investigation save/load
+gastrolog-hpgbj	845	Investigation permalinks
+gastrolog-2qyue	846	Responsive density
+gastrolog-3qah7	847	Query bar stage-based inline builder
+gastrolog-4t59f	848	Team namespace for saved queries
+gastrolog-3tf3l	849	Real-time presence infrastructure
+gastrolog-59qoz	850	Presence indicators in timeline
+gastrolog-406mx	851	Investigation timeline (audit trail during incident)
+gastrolog-5uley	852	Investigation handoff: protocol + dialog (whole-stack)
+gastrolog-quy1h	853	Purge command (delete records by expression across all vaults)
+gastrolog-283tl	854	Purge audit trail and compliance certificate
+gastrolog-5dwe7	855	Role-based display masking
+gastrolog-32hl8	856	Redact stage in route pipeline
+gastrolog-617nd	857	Audit vault (log all queries, accesses, exports)
+gastrolog-17d39	858	Data residency constraints (pin vaults to nodes/regions)
+gastrolog-4zgkf	859	Verifiable retention enforcement
+gastrolog-zz8hf	860	Research: behavioral baseline algorithm selection
+gastrolog-2z1cr	861	Per-source baseline model
+gastrolog-2x2jt	862	Anomaly score computation
+gastrolog-5jui9	863	anomaly_score as queryable field
+gastrolog-35dgz	864	Root cause field change detection
+gastrolog-3xfjm	865	UI: anomaly indicators in severity bar and timeline
+gastrolog-1nn57	866	Tenant model in config
+gastrolog-seq7w	867	Tenant-scoped query isolation
+gastrolog-55xmc	868	Per-tenant encryption keys (volume-level + SSE-KMS)
+gastrolog-3yku9	869	BYOK for cloud-backed vaults
+gastrolog-4g045	870	Tenant-aware routing
+gastrolog-lrgeh	871	Per-tenant resource quotas
+gastrolog-58jyn	872	Tenant lifecycle management API
+gastrolog-5euyi	873	Tenant-scoped billing metrics
+gastrolog-c07xi	874	Write-availability semantics while a vault placement member is Unreachable
+gastrolog-y6xea	875	Vault rebalancing across Live nodes (load-evening; lifecycle-state-driven only)
+gastrolog-5r3kq	876	Retention acceleration along the route chain under storage pressure
+gastrolog-66zrj	877	Partial-data query response (answer with available data, indicate gaps)
+gastrolog-3atjt	878	Capacity planning signals in inspector
+gastrolog-2wtre	879	Stdin piping mode for chaining queries
+gastrolog-1m78a	880	Terminal chart rendering (Unicode block characters)
+gastrolog-2wyo7	881	Parquet export format
+gastrolog-1ku57	882	Shared state sync (saved queries, history between CLI and UI)
+gastrolog-592ws	883	Purge command in CLI
+gastrolog-14xn2	884	Startup time benchmark (target < 3s)
+gastrolog-1e2bx	885	Memory tier budget enforcement
+gastrolog-63z5r	886	Define Tier as config entity referencing storage priorities
+gastrolog-1hfo3	887	Build new Vault entity managing ordered list of Tiers
+gastrolog-e0s05	888	Settings UI: Storage tab (StorageAreas + CloudServices)
+gastrolog-4vwks	889	Settings UI: Vault creation with tier chain configuration
+gastrolog-227cj	890	Inspector UI: Per-tier stats and chunk visibility
+gastrolog-bjc53	891	Query bar: autocomplete for inline_stats and let
+gastrolog-18z93	892	Settings UI: Data purge interface
+gastrolog-4nw6u	893	Settings UI: Field masking rules configuration
+gastrolog-4uwm3	894	UI: Audit log viewer
+gastrolog-6au7v	895	Settings UI: Data residency constraints
+gastrolog-4oter	896	Settings UI: Tenant management
+gastrolog-3bgpv	897	UI: Tenant-scoped search and settings
+gastrolog-ebyaq	898	UI: Partial-data indicators in search results
+gastrolog-5dtss	899	Help: Storage settings documentation
+gastrolog-4fage	900	Help: Tier chain and vault configuration documentation
+gastrolog-40hpz	901	Help: Data purge and compliance documentation
+gastrolog-3jf00	902	Help: Tenant management documentation
+gastrolog-54mvc	903	Node storage area registration (CLI flags + UI add form)
+gastrolog-yglv6	904	Per-tier retention policy UI
+gastrolog-3hej9	905	Per-tier rotation policy UI
+gastrolog-1rlxo	906	Rename 'local' tier type to 'file' throughout the stack
+gastrolog-18ybo	907	Tier replication (record-level write mirroring to secondaries)
+gastrolog-3it3q	908	Ingester high availability (automatic failover)
+gastrolog-4h7og	909	Active record forwarding to secondaries (fire-and-forget)
+gastrolog-1iqb2	910	Orphaned active chunks after cluster restart
+gastrolog-1cgxo	911	Stale tier data not cleaned up when node loses tier ownership
+gastrolog-62e6m	912	JSONL sink tier type for end-to-end verification
+gastrolog-4o4ie	913	Rotation/retention policy 'used by' shows tier type instead of meaningful name
+gastrolog-27zvt	914	Back pressure handling for record forwarding
+gastrolog-4j0xd	915	Remove vestigial VaultsDir and resolveVaultDir
+gastrolog-51ge9	916	General mechanism for routing frontend actions to the correct backend node
+gastrolog-2zrl1	917	In-memory config store with referential integrity and dependency graph
+gastrolog-5s7de	918	Config Store Integrity
+gastrolog-373mi	919	Rename TestVault RPC to TestCloudService
+gastrolog-3w5yx	920	Remove active chunk class and cache class from cloud service config
+gastrolog-2ka5j	921	Active chunk class and cache class should be storage class dropdowns
+gastrolog-44zui	922	Cloud tier replication streams records instead of syncing metadata
+gastrolog-9umo2	923	Cloud tier sealed chunks never transition to next tier in chain
+gastrolog-25vur	924	Unreadable cloud chunks have no recovery path
+gastrolog-bcxp7	925	Vault data repair and validation toolkit
+gastrolog-32gdh	926	Cloud-backed vault: validate cloud index against blob store
+gastrolog-5hf34	927	Cloud-backed vault: reconcile cloud index from object store
+gastrolog-27mtc	928	File vault: validate chunk directories against metadata
+gastrolog-5hn1s	929	Purge irrecoverable chunks with confirmation
+gastrolog-p8ayw	930	Inspector UI: chunk health status and repair actions
+gastrolog-18ylm	931	Restructure vault/tier data paths to use IDs and match entity hierarchy
+gastrolog-21wa8	932	Inspector vault detail hides tier headers when vault has no chunks
+gastrolog-5bcrq	933	Multi-Raft: per-tier Raft groups for chunk metadata and coordination
+gastrolog-1pr6t	934	Multi-raft group manager: lifecycle, transport, and storage
+gastrolog-5ia5a	935	Chunk metadata FSM: per-tier state machine for chunk lifecycle
+gastrolog-lmpoa	936	Wire file tier metadata through tier Raft group
+gastrolog-4qrx3	937	Wire cloud tier metadata through tier Raft group
+gastrolog-4i70y	938	Automatic voter/nonvoter enforcement for all Raft groups
+gastrolog-5ebm6	939	MultiRaftTransport: group-multiplexed gRPC transport for hashicorp/raft
+gastrolog-3cgz0	940	Migrate config Raft to MultiRaftTransport
+gastrolog-2zub0	941	RaftGroupManager: unified lifecycle for config and tier Raft groups
+gastrolog-1kr91	942	Retention sweep job descriptions should include tier position and type
+gastrolog-5dhxd	943	Remove RF=2: replication factor must be 1 or 3+
+gastrolog-2rymv	944	Cloud tier transition to JSONL tier fails: next tier not found in vault
+gastrolog-626uq	945	Standardize SettingsCard CRUD actions (onSave, onCancel, onDelete)
+gastrolog-13qvg	946	Restore RF=2 with voter/nonvoter model
+gastrolog-2oqgx	947	Support same-node replication across different storage areas
+gastrolog-6b4m8	948	Inspector: cloud-service entity visibility in the storage view
+gastrolog-2475z	949	Search vs inspector record count discrepancy in multi-tier vaults
+gastrolog-125wx	950	Controlled tier decommissioning with chunk migration
+gastrolog-42j4n	951	No UI option to delete tier data when removing a tier
+gastrolog-3tve1	952	Backend code cleanup and refactoring
+gastrolog-60n81	953	Split query.go (2,279 lines) into focused files
+gastrolog-41u8e	954	Split server.go (1,254 lines) into focused files
+gastrolog-5pplu	955	Split config/config.go (917 lines) by domain type
+gastrolog-5wi0s	956	Decompose Orchestrator god object into focused managers
+gastrolog-2f8et	957	Deduplicate proto-to-config conversion between server and command packages
+gastrolog-3duvl	958	Extract connect error handling boilerplate into helpers
+gastrolog-12aj1	959	Consolidate test setup code into shared memtest package
+gastrolog-37rev	960	Define provider interfaces for server handlers
+gastrolog-hwhxw	961	Move VaultSnapshot to neutral package to eliminate cluster/orchestrator duplication
+gastrolog-4s6eg	962	Centralize parseUUID and validation helpers in server package
+gastrolog-66y14	963	Untracked goroutines in orchestrator lifecycle (watchdog, ack replication)
+gastrolog-52733	964	pipelineAPI receiver goroutine can deadlock on doneCh send
+gastrolog-484rm	965	Network I/O under orchestrator RLock in forwardToSecondaries
+gastrolog-59xbm	966	context.Background() in record forwarder stream creation ignores shutdown
+gastrolog-5zkil	967	RecordForwarder.Close() races with in-flight drainToStream
+gastrolog-5nui7	968	Finalize TierInstance construction before adding to vault
+gastrolog-200am	969	Retention sweep never runs on cross-node secondary tiers
+gastrolog-6cnoc	970	Simplify cluster lifecycle: discovery-based reconciliation
+gastrolog-2fg1w	971	Replace per-tier rotation job lifecycle with discovery-based sweep
+gastrolog-5ndn2	972	Replace multi-path filter recompilation with periodic reconciliation
+gastrolog-a5igp	973	Compute replication targets from config at use time instead of caching
+gastrolog-157g3	974	Make AddIngester idempotent (stop-old-start-new)
+gastrolog-2sqs5	975	Unify RemoveVault and ForceRemoveVault into single teardown path
+gastrolog-4j68t	976	Centralize primary/secondary tier role checks
+gastrolog-5a5bl	977	Tier Raft FSM empty on secondary nodes — chunk manifest not propagating
+gastrolog-rvhlg	978	Define the storage/tier/node relationship for multi-store replication
+gastrolog-3rq4s	979	Enforce 1:1:1 tier/node/storage relationship
+gastrolog-1dqmk	980	Enforce 1:1:1 tier/node/storage in config validation
+gastrolog-51peo	981	Remove same-node multi-store TierInstance creation
+gastrolog-15fqq	982	Replace PrimaryNodeID with Raft leader election
+gastrolog-2l1d7	983	Rename primary/secondary to leader/follower across the stack
+gastrolog-6bux1	984	Wire retention and replication to Raft leadership
+gastrolog-19f07	985	Update UI for leader/follower model
+gastrolog-48gff	986	Search hits deleted chunk during retention race
+gastrolog-2rvak	987	Inspector record count is best-effort, not authoritative
+gastrolog-2ycwz	988	Replace custom chunk ID format with UUIDs
+gastrolog-1j6d9	989	Bootstrap script for automated cluster setup
+gastrolog-4xw8f	990	Show retention status on chunks in inspector
+gastrolog-1jijm	991	Inspector should use server-streaming subscription, not polling
+gastrolog-1s8ey	992	Decouple config from runtime state in entity instances
+gastrolog-rrf6g	993	Index build fails with 'invalid attributes data' after tier drain
+gastrolog-28tlm	994	Occasional missing replica after tier drain (RF=4 shows 3)
+gastrolog-1rv42	995	Cloud tier search broken: S3 InvalidRange on drained chunks
+gastrolog-1z7jb	996	Source tier chunks not cleaned up after inter-tier transition
+gastrolog-3ir12	997	Audit entire backend for swallowed errors
+gastrolog-wpdef	998	Tools menu: extract scatterbox burst mode into a standalone debugging tool
+gastrolog-1rphx	999	Audit and consolidate duplicate conversion/serialization code paths
+gastrolog-3l7ow	1000	E2E tests for tier transitions and cloud storage
+gastrolog-2a1kn	1001	Unify record forwarding and sealed chunk replication into a single ordered stream
+gastrolog-5c6fp	1002	Remove legacy RecordForwarder now that TierReplicator handles all follower replication
+gastrolog-5d5a3	1003	Self-ingester reliability: don't drop log lines under pressure
+gastrolog-4fguu	1004	Ingester throttling via channel pressure feedback
+gastrolog-1k3u5	1005	Code Health: Quick Audit Findings
+gastrolog-hv2g2	1006	buildFullConfig swallows errors — partial config returned as 200 OK
+gastrolog-3jgq3	1007	Cross-node replication failures silently swallowed
+gastrolog-3i2on	1008	histogramToProto divergence — missing CloudCount in app/executors copy
+gastrolog-4ytli	1009	useSearchView god-hook: 932 lines, 90+ return values
+gastrolog-2birf	1010	openActiveChunk: 160 lines, 12 branches, cascading cleanup
+gastrolog-5wzw7	1011	VaultEdit: 6 parallel Record<string, string> maps kept in sync manually
+gastrolog-48dbi	1012	VaultSettingsCard handleSaveAll: 115 lines, 10 branches
+gastrolog-6bd7d	1013	formatBytes duplicated 4x across frontend + 2x in Go
+gastrolog-3jhj0	1014	Lookup watcher errors silently discarded in all 3 implementations
+gastrolog-39b5y	1015	Forward handler vault_id parse boilerplate repeated 15x
+gastrolog-5x61o	1016	buildTierInstance/buildTierInstances: 5 nesting levels, leader/follower branching
+gastrolog-4ixl2	1017	Replication/forwarding timeouts scattered as magic numbers
+gastrolog-3ub8p	1018	useCrudHandlers uses any types for mutations
+gastrolog-9nwlc	1019	ServiceSettings data: any for typed proto settings response
+gastrolog-19x6v	1020	loadInitialLookupConfig silently returns on failure
+gastrolog-1egsh	1021	Forwarding channel cap (16384) not configurable — overflow drops records
+gastrolog-s65ki	1022	RouteConfig.Distribution bare string — should be named type
+gastrolog-4s0ro	1023	tierTypeLabel duplicated between VaultSettingsCard and VaultsSettings
+gastrolog-dcamh	1024	nodeNameMap construction repeated in 4 files
+gastrolog-4gekc	1025	HistogramChart: 548 lines mixing data, options, and handlers
+gastrolog-2pus7	1026	memory/store.go Load: 127 lines of 14 identical copy-and-sort blocks
+gastrolog-5xbk3	1027	4 lookup section files share ~50 lines identical CRUD scaffolding
+gastrolog-tv9sn	1028	uuid.Parse silently yields nil UUID in cert ID resolution
+gastrolog-4sgkg	1029	_ = tmp.Close() after io.Copy in upload — delayed write error undetected
+gastrolog-6cdcc	1030	Default memory tier max records (10000) not a named constant
+gastrolog-3llh7	1031	ReadHeaderTimeout (10s) duplicated in server_tls.go
+gastrolog-1xxfc	1032	Frontend .then() without .catch() in 9 settings components
+gastrolog-1j2c4	1033	UsedByStatus Vault interface uses [key: string]: any
+gastrolog-4dd48	1034	File chunk manager attr.log corruption under concurrent Append
+gastrolog-1b66s	1035	Replication tests use memory tiers and single orchestrator
+gastrolog-5mi8u	1036	Drain tests mock doesn't import records on remote node
+gastrolog-2iqlo	1037	Eject tests use fake chunk manager, never real file manager
+gastrolog-1klg2	1038	Retention sweep delete never forwards to replica nodes
+gastrolog-5g2ps	1039	Transition tests don't verify chunk directory removed from disk
+gastrolog-69ota	1040	Multinode server tests only cover search fan-out, miss replication and transitions
+gastrolog-63cku	1041	Transition concurrent with active appends not tested
+gastrolog-2wz6f	1042	Drain concurrent with active ingestion not tested
+gastrolog-5omo1	1043	Cursor open on chunk when Seal fires — rotation race untested
+gastrolog-60h49	1044	Cloud blobstore tests use infallible in-memory mock
+gastrolog-3u8uh	1045	Transition: remote import succeeds but source delete fails — data duplication
+gastrolog-2zsjr	1046	No test for disk full (ENOSPC) during chunk seal
+gastrolog-3p8zh	1047	ImportToTier tests trust metadata RecordCount, never verify via cursor
+gastrolog-5otbi	1048	Vault reconfiguration during active tier transition not tested
+gastrolog-3vzez	1049	Tier sharing between vaults is a data integrity failure
+gastrolog-17x6l	1050	CLI inspect command for vault/tier/chunk details
+gastrolog-43zgr	1051	Cloud tier leader has no cloud backing — buildTierInstanceForStorage strips sealed_backing unconditionally
+gastrolog-93yiz	1052	Surface per-chunk storage class in proto, UI and CLI
+gastrolog-yyjn3	1053	Test orchestrators leak gocron schedulers — race detector 37x slowdown
+gastrolog-24pot	1054	Intermittent ErrInvalidEntry in cluster replication tests under parallel load
+gastrolog-hobvm	1055	CI blocked: cluster and lookup tests hang at 600s timeout
+gastrolog-427mh	1056	Retention sweep lacks singleton mode — concurrent sweeps race after restart
+gastrolog-3flfp	1057	Runtime log level switching
+gastrolog-5gl1j	1058	Cold tier re-downloads all cloud chunks on every restart to rebuild indexes
+gastrolog-asg4l	1059	Cloud-tier chunks always show 'no cloud badge' on follower nodes
+gastrolog-4rp6i	1060	Cluster data plane wedges silently when one follower is paused (SIGSTOP)
+gastrolog-280gy	1061	Cold-tier S3/MinIO outages are silent at WARN/ERROR level
+gastrolog-5grpa	1062	Catchup transfers FSM-retired chunks, then reconcile deletes them as orphans
+gastrolog-264pk	1063	Startup skips empty vaults, breaking snapshot-restored nodes
+gastrolog-2mnv8	1064	Cursor read races writer: stale mmap size in chunk index path
+gastrolog-57qom	1065	Tier raft membership desync at startup + non-leader dispatcher trying to AddVoter
+gastrolog-4doag	1066	Tier raft snapshot install loops on 'no such file or directory' for ~10 min after restart
+gastrolog-3rvws	1067	Index format loaders use os.ReadFile, slurping entire index files into heap
+gastrolog-e3qug	1068	Fluent forward ingester gunzip is unbounded (gzip bomb / DoS)
+gastrolog-21xs8	1069	Cloud storage operations use context.Background, no timeouts
+gastrolog-50271	1070	transitionChunk marks chunks unreadable on transient network errors
+gastrolog-271o8	1071	HeaderBar cluster node list is unsorted
+gastrolog-31riw	1072	RebuildMissingIndexes spams cloud-backed chunks at startup
+gastrolog-1e5ke	1073	Cluster shutdown: drain components in order, no timeouts as the primary mechanism
+gastrolog-3n9tn	1074	CLI --addr flag should use URL scheme for unix sockets
+gastrolog-89k15	1075	PostSealProcess index build attempted on unsealed follower chunk
+gastrolog-572d7	1076	Remove legacy ChunkTransferrer fallback paths replaced by TierReplicator
+gastrolog-63rnl	1077	Dead code audit: transferrer mocks, replaceForwardedChunk, chunk-ID sync workarounds
+gastrolog-47qyw	1078	Alert on sustained high rotation and retention rates
+gastrolog-u9tun	1079	Cloud tier retention leaves local cache behind after expiring chunk
+gastrolog-4913n	1080	Durability handoff between tiers (durable ack protocol)
+gastrolog-68fqk	1081	Cloud tier S3 failure during startup permanently kills vault on that node
+gastrolog-1s3mf	1082	Align tier Raft leader with placement leader via TransferLeadership
+gastrolog-56k0w	1083	Flaky transition burst tests — follower cleanup race
+gastrolog-1jzmw	1084	RebuildMissingIndexes spams cloud-backed chunks on every restart
+gastrolog-2b1xp	1085	Replication forward to dead peers has no backoff — log spam on every record
+gastrolog-1qyc8	1086	Replication catchup log verbosity — INFO per chunk is too noisy
+gastrolog-10h56	1087	Cluster self-healing after node failure
+gastrolog-5vkry	1088	Panic in token indexer: index out of range during cloud chunk index build
+gastrolog-43xgf	1089	Separate config from system state
+gastrolog-35nlm	1090	System Architecture: config/runtime split, unified tier leadership, stable Raft groups
+gastrolog-292yi	1091	All nodes in all tier Raft groups — decouple storage from Raft membership
+gastrolog-3q48k	1092	Remove --voteless flag, use Raft non-voting members instead
+gastrolog-5zd43	1093	MultiRaft: batch heartbeats and fsync across tier Raft groups
+gastrolog-2kx4r	1094	Extract runtime state from system.Config into system.Runtime
+gastrolog-63mix	1095	Suppress tier Raft replication noise for dead peers
+gastrolog-2uimb	1096	Follower nodes rebuild indexes for every replicated chunk on every restart
+gastrolog-4aslc	1097	Catchup fails when recovering node hasn't finished building tiers
+gastrolog-3tp89	1098	Move system Raft group to shared WAL, drop boltdb dependency
+gastrolog-2xqua	1099	Coalesce Raft heartbeats across all groups into a single RPC per peer
+gastrolog-69hyj	1100	Proto ID fields: string to bytes wire format optimization
+gastrolog-342hc	1101	Fix E2E test suite after GLID migration
+gastrolog-zex3l	1102	Fix failing TestClusterTransitionThreeTierChainBurst
+gastrolog-3ux69	1103	Frontend react-doctor score regressed from 90 to 86
+gastrolog-4q2b3	1104	Lookup settings broken + missing features
+gastrolog-5urhz	1105	Parallelize E2E tests with isolated cluster-per-worker + cloud storage backends
+gastrolog-34tlv	1106	useSystemMutation invalidates every query cache on every mutation
+gastrolog-47vz1	1107	Replace JSONPath with jq (gojq) for JSON lookup transformation
+gastrolog-2xtnr	1108	Binary lookup file format for JSON/CSV lookup tables
+gastrolog-l1ywp	1109	YAML file lookup tables
+gastrolog-68vun	1110	Drag-to-reorder columns in static lookup table editor
+gastrolog-2nngw	1111	Cloud tier: excessive backfill churn and log noise in multi-node clusters
+gastrolog-3y4b3	1112	Add Discard button to all settings cards missing one
+gastrolog-4js27	1113	Ingester classification field (passive/active)
+gastrolog-53gal	1114	Passive ingester HA — run listeners on all nodes
+gastrolog-5b5qd	1115	Active ingester HA — placement manager + Raft checkpoint replication
+gastrolog-4z596	1116	Per-node local ingesters — self + metrics
+gastrolog-2ty8a	1117	Ingester node selection and placement infrastructure
+gastrolog-1dex0	1118	Active ingester HA — Raft-placed single-node with checkpoint replication
+gastrolog-1h7o6	1119	Ingester node selection and placement infrastructure
+gastrolog-20kxv	1120	Passive ingester HA — listen on all selected nodes with retry
+gastrolog-ju7hk	1121	Active ingester HA — Raft-placed single-node with checkpoint replication
+gastrolog-11rzz	1122	Retention chunk delete forwarding should retry on failure
+gastrolog-458vx	1123	Non-storage nodes skip tier Raft group registration on dynamic tier add
+gastrolog-1kr8f	1124	Broadcast system improvements
+gastrolog-2i12b	1125	Broadcast Send is sequential and ignores caller deadline
+gastrolog-19bq4	1126	Peer-cache entries never expire when a node is permanently removed
+gastrolog-54157	1127	Broadcast observability metrics
+gastrolog-5et04	1128	Remove redundant periodic job broadcast
+gastrolog-3kjge	1129	Event-driven UI updates / kill polling
+gastrolog-5mcqm	1130	Scheduler event broker (foundation)
+gastrolog-49bek	1131	Rewrite WatchJobs to subscribe to the scheduler event broker
+gastrolog-34mtg	1132	Kill useJob 1s polling (subsume into WatchJobs subscription)
+gastrolog-14ejy	1133	Add WatchIngesterStatus stream (replaces useIngesterStatus polling)
+gastrolog-4y03v	1134	Active-chunk live stats — event granularity decision
+gastrolog-47u85	1135	Per-peer tx/rx byte counters on inter-node gRPC transport
+gastrolog-2kcw4	1136	Reclassify ingester HA axis from active/passive to singleton/parallel
+gastrolog-61kjk	1137	Canonicalize node identity in raft StableStore, remove home/node_id auto-regenerate
+gastrolog-1k3l9	1138	Add NodeID to EventID — resolve multi-node ingester identity collision
+gastrolog-2ag4y	1139	Stale ingester alive state persists after crash or config edit while down
+gastrolog-1uhsr	1140	Split PutSettings into one RPC per settings page
+gastrolog-233am	1141	Remove /metrics Prometheus endpoint
+gastrolog-2c96i	1142	Retention-evicted cloud chunks flood logs AND UI alert panel
+gastrolog-5z607	1143	Stale placement view: RPCs sent to nodes that no longer own the vault/tier
+gastrolog-5u745	1144	GLID shortener should middle-ellipsize to fit available width, not fixed char counts
+gastrolog-3ayz3	1145	Retention transition retries corrupted chunks forever, flooding ERROR logs
+gastrolog-4nrum	1146	Histogram double-counts records during tier transition, then drops below real count after
+gastrolog-qqgdj	1147	Benchmarking Program: Cross-Platform Performance Baselines
+gastrolog-1p5t2	1148	Build benchmark framework with full environment provenance
+gastrolog-1gr5j	1149	Benchmark histogram/timechart execution paths
+gastrolog-147yh	1150	Benchmark local query performance (index hit vs scan paths)
+gastrolog-170qy	1151	Benchmark retention-disposition data movement and query interference
+gastrolog-67a41	1152	Benchmark remote query fan-out and merge cost
+gastrolog-3nqgm	1153	Benchmark follow/search-then-follow streaming latency
+gastrolog-3gfr8	1154	Benchmark inter-node record forwarding path
+gastrolog-2gejz	1155	Benchmark ingest append throughput and latency
+gastrolog-48fdc	1156	Network inspector sparklines should be backend-owned, not UI-cold-started
+gastrolog-18pnu	1157	Window operators/functions for time-series and counter analytics
+gastrolog-30e9f	1158	Preserve leader WriteTS when importing sealed chunks on tier replicas
+gastrolog-5q4l5	1159	Add help recipes for edge ingress (SNMP traps and similar)
+gastrolog-1bkcg	1160	Align settings mutations with authoritative API responses (naming + empty Put bodies)
+gastrolog-63kuf	1161	WatchSystem: push full config snapshots, not version-only (avoid push-then-pull GETs)
+gastrolog-4xusf	1162	Volume histogram: tier-transition double counting and inflated cloud bars
+gastrolog-4vz40	1163	Cluster-wide data destruction cascade triggered by transient peer EOF (tier-loss wipe + retention storm)
+gastrolog-3eghu	1164	Architectural redesign: stabilize orchestration and metadata consistency
+gastrolog-65i20	1165	Rework Raft topology: replace tier-level groups with vault-level groups
+gastrolog-5j6eu	1166	Clean up orchestrator hierarchy: enforce orchestrator -> vault -> tier -> chunk structure
+gastrolog-k1ej7	1167	Define vault-level control-plane architecture and invariants
+gastrolog-5xxbd	1168	Implement vault-level Raft groups and FSM namespacing
+gastrolog-554s3	1169	Refactor orchestrator APIs to explicit vault->tier manager ownership
+gastrolog-4ip1o	1170	Enforce vault-level availability gating and startup readiness
+gastrolog-5ff7z	1171	Build reliability test matrix for restart and failover
+gastrolog-2ze8j	1172	Decommission legacy tier-Raft and shortcut code paths
+gastrolog-3gahz	1173	Implement shared WAL segment GC with Raft-safe retention
+gastrolog-4b1p7	1174	Build exhaustive WAL verification harness (crash, churn, replay)
+gastrolog-5kszq	1175	CLI inspect parity with web inspector
+gastrolog-1uh5h	1176	GetFields returns invalid UTF-8 in FieldValue.value — proto marshal fails
+gastrolog-5oofa	1177	Paused peer causes cluster-wide stall — sync RPC head-of-line blocking
+gastrolog-2kio8	1178	Fast paused-node detection via 1s heartbeat broadcast
+gastrolog-57loe	1179	Parallelize chunk compression with bounded encoder pool
+gastrolog-4dh5i	1180	Research: chunk-local indexing & compression approaches (FST, Roaring, CLP, columnar)
+gastrolog-26zu1	1181	JSON indexer Build path SIGBUS: mmap-during-mutation race with compression/retention
+gastrolog-uccg6	1182	Local chunk manager appends to FSM-sealed chunk after crash recovery
+gastrolog-28yi3	1183	Vault inspector wraps chunk IDs to two lines instead of single-line truncation
+gastrolog-51gme	1184	Unify chunk lifecycle / dead-chunk cleanup behind a single reconciler
+gastrolog-2dgvj	1185	Follower-side catchup for sealed chunks missed during pause
+gastrolog-csspr	1186	UI handlers hang when any cluster peer is paused or partitioned
+gastrolog-2ob86	1187	WatchChunks stream silent on followers for cross-node chunk events
+gastrolog-2owzp	1188	Cloud upload's removeLocalDataFiles bypasses per-chunk lock — SIGBUS regression
+gastrolog-2yeht	1189	EnsureSealed steady-state skip-active breaks downstream-tier delete obligations
+gastrolog-3570f	1190	GetIndexes returns ErrChunkNotFound for chunks that have migrated tiers
+gastrolog-533l9	1191	Local-active chunks on rejoining node stay stuck if FSM has only tombstone
+gastrolog-5qwkw	1192	ImportRecords drops EventID — cross-node replica records have zero EventID in idx
+gastrolog-5tl95	1193	Refresh interval resets to Off on time-range change; off→Ns doesn't fire immediately
+gastrolog-44b9r	1194	Add EventID-identity tests to every ingester
+gastrolog-2t48z	1195	Misleading 'vault not found' on tier-replication seal/import
+gastrolog-151ut	1196	Audit MigrateVault and MergeVaults for the tiered-vault model
+gastrolog-66b7x	1197	Histogram per-chunk count uses physical position arithmetic; should use entry-rank in IngestTS-sorted index
+gastrolog-1g6br	1198	Retention staircase: collapse multi-sweep pipeline to event-driven on FSM applies
+gastrolog-20z6h	1199	Cloud-backed chunks render fixed-height ghost bars in histogram (no interpolation, no fetch)
+gastrolog-2zdsc	1200	Time-range 'All' button immediately bounces back to 5m
+gastrolog-2pw28	1201	Chunk redesign — single source of truth + GLCB-as-canonical sealed format
+gastrolog-3uxaa	1202	Delete dead code: computeIngestBounds, computeSourceBounds
+gastrolog-35l6a	1203	Reorder uploadToCloud + adoptCloudBlob to close the upload-race window
+gastrolog-33b2y	1204	Delete repairCloudBounds, validateTSExtents, cloudTSExtents + RegisterCloudChunk re-derivation
+gastrolog-4p2wr	1205	Delete histogram interpolation + per-bucket-guard fallbacks
+gastrolog-2qaou	1206	Delete defensive AnnounceCreate/AnnounceSeal in uploadToCloud + adoptCloudBlob
+gastrolog-3fl5t	1207	Introduce MetadataReader; route histogram + sealed-chunk reads through it
+gastrolog-24m1t	1208	GLCB everywhere: drop CompressChunk, seal directly to data.glcb, drop .ts-cache + CacheDir
+gastrolog-4k5mg	1209	Collapse chunk.cloud.Manager into unified chunk.Manager with optional CloudStore; drop tier type field
+gastrolog-grnc3	1210	Add hash + cloud-service-ID snapshot + key-scheme byte to CmdUploadChunk + Entry; verify on cache re-fetch
+gastrolog-3o5b4	1211	Binary chunk replication via GLCB copy (drop ImportRecords streaming)
+gastrolog-jqylj	1212	Spike: Phase 0 indexing — FST/Roaring/bloom on one tokenized field
+gastrolog-4jxqz	1213	GLCB codec abstraction: versioned per-section dispatch
+gastrolog-2g334	1214	Histogram drops chunks at both ends of last=Nm window
+gastrolog-2idw8	1215	Cache eviction policy for in-tree warm cache (post-7k)
+gastrolog-1dg3i	1216	Phase 2: collapse histogram TS-index access onto unified GLCB section reader
+gastrolog-3ukgz	1217	FSM-vs-local-cm divergence after snapshot restore: cloud-backed chunks missing from cm.cloudIdx
+gastrolog-5nhwe	1218	Stale FSM entries for hot/warm-tier chunks with no on-disk presence anywhere
+gastrolog-1emor	1219	Multi-vault search pagination restarts on every page (resume token routing + remote expansion)
+gastrolog-3ul0s	1220	Enforce vault-shape immutability for type and cloud_service_id
+gastrolog-5951d	1221	Histogram off-by-2 vs results count + level breakdown missing on file tier
+gastrolog-4qhej	1222	Enable zstd compression on inter-node Connect-RPC transport
+gastrolog-55dej	1223	Vault refactor: collapse tiers, single-storage vaults
+gastrolog-257l7	1224	Phase 1: tier collapse (proto + types)
+gastrolog-69fd5	1225	Phase 6: GLCB unification - uncompressed local format
+gastrolog-3iy5l	1226	Phase 2: vault config simplification
+gastrolog-1huz5	1227	Phase 3: three-state chunk lifecycle (Active/Sealing/Sealed)
+gastrolog-42f9z	1228	Phase 4: retention as routing event
+gastrolog-4kkoo	1229	Phase 5: routing table model (source + content predicates)
+gastrolog-46tmh	1230	Phase 7: implicit cross-vault dedup at the search-side emit boundary
+gastrolog-53qzm	1231	Phase 8: investigation extraction primitive
+gastrolog-231ik	1232	Reliability orch tests flake in CI/CD
+gastrolog-5sywa	1233	Rip out receipt-protocol FSM commands (Phase 4 follow-up)
+gastrolog-3pf9w	1234	Redesign WatchChunks: stream chunk diffs instead of bare wake-up signals
+gastrolog-18du3	1235	Vault retention disposition flag — default delete, opt-in route
+gastrolog-58ubz	1236	Investigation extraction: copy query results into a new or existing vault
+gastrolog-w0beo	1237	Container deployment story
+gastrolog-46yu5	1238	Dockerfile + entrypoint hygiene: bool handling, missing flags, EXPOSE/VOLUME/OCI labels, env var docs
+gastrolog-5zucf	1239	Health endpoints: /healthz (liveness) + /ready (readiness) + Dockerfile HEALTHCHECK
+gastrolog-o9z6o	1240	Non-interactive cluster bootstrap: file-based token sharing (default) + opt-in HTTP endpoint
+gastrolog-3ot7r	1241	Initial admin provisioning via env or file (preserves first-access UI)
+gastrolog-4agdq	1242	Deployment recipes: docker run, compose, Swarm, Kubernetes, Podman, uncontainerized
+gastrolog-1ex3b	1243	Cloud-backed file vaults skip follower replication and ignore live config updates
+gastrolog-2g7lr	1244	"All nodes" on ingesters is UI-cosmetic — bakes snapshot at config-write, doesn't pin to new joiners
+gastrolog-e7pez	1245	setup-deps.sh / add-storage.sh idempotency check is broken; storage only lands on bootstrap
+gastrolog-3tn5g	1246	Replication job reports success even when some follower targets failed
+gastrolog-3rmly	1247	Existing chunks don't auto-catchup to new replicas when RF grows on a vault
+gastrolog-6c32m	1248	Late-joining followers can't join existing per-vault Raft groups (stuck in pre-vote)
+gastrolog-2boj1	1249	Finish tier elimination — gastrolog-257l7 closed prematurely, residue everywhere
+gastrolog-2l918	1250	Add 'transfer chunks' retention disposition: move sealed chunks to a target vault unchanged
+gastrolog-1rj63	1251	Rotation policy changes don't apply until next sweep (or never)
+gastrolog-2nxij	1252	Settings UI doesn't refresh after creating or editing entities
+gastrolog-1bgvm	1253	Active chunk record count oscillates in inspector UI
+gastrolog-50n4b	1254	Policy changes during fresh-cluster warm-up are silently dropped
+gastrolog-1rbuf	1255	Empty rotation/retention policies can be created and assigned silently
+gastrolog-1vxxw	1256	Histogram tooltip clips at top of chart on tall bars
+gastrolog-my66y	1257	AllNodes ingesters only start on creator node after cluster restart
+gastrolog-3fftf	1258	AllNodes ingesters absent from non-creator nodes in node inspector
+gastrolog-3syzn	1259	Inspector and Settings read ingesters from two separate caches
+gastrolog-2e2qs	1260	Frontend domain model layer — stop leaking proto into components
+gastrolog-5l1bj	1261	Foundation: EntityID type + ID conversion utilities
+gastrolog-3wkiu	1262	Ingester entity model + consumer migration
+gastrolog-10vew	1263	Node entity model + node-registry hook
+gastrolog-3dyau	1264	Vault entity model + consumer migration
+gastrolog-w9p39	1265	Job entity model + consumer migration
+gastrolog-24obv	1266	Route entity model + consumer migration
+gastrolog-4v72e	1267	ESLint guard: forbid api/gen imports in src/components
+gastrolog-1ox8z	1268	OnIngesterAlive Raft apply swallows errors — FSM alive map silently drops entries
+gastrolog-34olz	1269	config node list-storage -o json ignores node-name filter argument
+gastrolog-4zy8a	1270	vault-ctl Raft groups don't expand when cluster scales out
+gastrolog-1ftiu	1271	Outbound record sinks (Fluent Forward, cross-cluster forwarding) — open design questions
+gastrolog-36pmd	1272	Frontend cache invalidation is hand-wired; adopt a tag/store architecture
+gastrolog-3wsfp	1273	ADR + entity catalog: adopt Zustand stores for stream-fed resources
+gastrolog-4s6ip	1274	Frontend state: Zustand entity-store skeleton + stream-patch infrastructure
+gastrolog-kqu3r	1275	Frontend state: migrate Chunks + Indexes; rewrite WatchChunks; cover indexes-on-transition bug
+gastrolog-408bg	1276	Fix RF-change → chunks staleness via placement-change detection in useWatchSystem
+gastrolog-621rt	1277	Frontend state: migrate Vaults + Stats + Alerts
+gastrolog-2cyes	1278	Frontend state: migrate ClusterStatus + Nodes + Routes + route-stats
+gastrolog-33het	1279	Frontend state: migrate preferences + savedQueries + certificates + ingester read-only (auth split to follow-up)
+gastrolog-3f67y	1280	Frontend state: migrate systemStore + settingsStore + logComponentsStore + useSystemMutation factory
+gastrolog-2m8cy	1281	Frontend state: migrate authStore + usersStore + 8 invalidateQueries call sites
+gastrolog-6bvu6	1282	slogCaptureCh fills + alerts when self ingester is disabled (producer-without-consumer)
+gastrolog-40amp	1283	search returns ~10 records from the latest chunk only for last=5m queries
+gastrolog-4vr0l	1284	Environment banner in header (CLI-configurable label + color)
+gastrolog-3mk6k	1285	test leak: backend/internal/server/vaults/ accumulates GLID dirs from multinode tests
+gastrolog-1gh5s	1286	K8s rolling upgrade leaves vault-ctl Raft groups stuck without leader
+gastrolog-66vmg	1287	Replica count UI lag after leadership transfer; resolves with page reload
+gastrolog-5n6xz	1288	Cluster leader stuck after burst scale-out (3 → 10 nodes)
+gastrolog-3idjc	1289	dispatch: "vault not found" race between AddVault and AddVaultInstance on pod startup
+gastrolog-2b9yi	1290	inspector: vault filter ignores placements, hides leader/follower membership on remote node tabs
+gastrolog-19241	1291	new joiner does not backfill historical sealed chunks; under-replicated window deleted after 1h grace instead of replicated
+gastrolog-2eclw	1292	vault leader transfer during rolling redeploy leaves orphan active chunk on previous replica set
+gastrolog-15fm8	1293	receipt protocol leaks pendingDeletes with empty ExpectedFrom when leader transfers between final ack and finalize
+gastrolog-617m6	1294	active-chunk reconcile at seal: per-chunk EventID hash chain + record-level divergence resolution
+gastrolog-3qr8z	1295	chunk-state convergence under cluster topology changes
+gastrolog-6bfwk	1296	K8s scale-down via kubectl scale strands Raft voters + NodeConfig entries; no auto-prune for unreachable voters
+gastrolog-485u1	1297	DeleteNode FSM apply leaves IngesterAlive / NodeStorageConfig / IngesterAssignments entries stale
+gastrolog-3gewc	1298	Retention size policy uses logical bytes; UI shows on-disk bytes — confusing mismatch
+gastrolog-590qd	1299	Vault details: move above column header, restructure as labeled grid, add disk/cloud bytes + ingest rate + sparkline
+gastrolog-5vp6g	1300	Single canonical append-and-fold path for active chunks (audit + invariant)
+gastrolog-15ph0	1301	Per-chunk rolling xxh3 hash, durable in vault-ctl FSM (active + sealed)
+gastrolog-3sr34	1302	Reconcile(chunkID): k-way merge + cross-replica record fetch + local rebuild
+gastrolog-zp1uo	1303	Wire four reconcile triggers: seal mismatch, late-apply, integrity sweep, operator RPC
+gastrolog-24iv4	1304	stale-voter-reaper was the wrong fix; preStop hook (option 1 from gastrolog-6bfwk) is the right answer
+gastrolog-2cb2r	1305	joiner cluster-membership AddVoter races on fresh bootstrap; pod restarts under CrashLoopBackOff instead of app-level retry
+gastrolog-43irb	1306	Add runtime info to Help → About; move topic to top
+gastrolog-1cjdk	1307	cluster.Server.RemoveServer silently no-ops for non-existent IDs; callers misreport success
+gastrolog-3xmtk	1308	Node removal discards replicas without drain or RF-safety gates — data loss possible during routine scale-down
+gastrolog-3vyex	1309	Node-removal RF-preservation gate: refuse removal that would drop a vault below configured RF (with per-iteration re-check)
+gastrolog-1q6m1	1310	cluster wait-catchup: synchronous drain/catch-up completion signal
+gastrolog-2wzcz	1311	Orphaned chunks on removed-node storage: detection and standing alert (no auto-GC)
+gastrolog-4yvhh	1312	ImportSealed packs entire chunk into one gRPC message; catchup wedged once chunks exceed 128 MiB
+gastrolog-5z7l8	1313	Active-chunk replication not reaching followers (only sealed chunks replicate)
+gastrolog-2yeie	1314	preStop demote-self destroys cluster membership on every pod restart
+gastrolog-2i1g9	1315	FSM-authority migration: lifecycle, learners, audit cleanup
+gastrolog-gr6wy	1316	Design: node lifecycle states — soft-offline and learner promotion
+gastrolog-5rh68	1317	Design: residency tracking mechanism — constrained placement vs pendingCatchups
+gastrolog-5dfv7	1318	Audit: subsystems treating disk as authority
+gastrolog-5eu6v	1319	Refactor: rename system Raft group to cluster-ctl
+gastrolog-32bf2	1320	Feature: orphan chunk repatriation (FSM-glitch insurance)
+gastrolog-4pnht	1321	Implement node lifecycle state machine
+gastrolog-slc6l	1322	Implement state-driven placement guard
+gastrolog-39m2k	1323	Implement Unreachable auto-trigger sweep and heartbeat-resume auto-clear
+gastrolog-1nsp4	1324	Implement operator CLI verbs for node state transitions
+gastrolog-2ch9y	1325	Implement decommission orphan-refusal gate
+gastrolog-gcbx7	1326	Implement per-vault-ctl-group learner promoter
+gastrolog-2czh9	1327	Implement system-Raft learner promoter
+gastrolog-41sut	1328	Change JoinCluster to add new nodes as learners
+gastrolog-3y8py	1329	Reframe chunk-manager loadExisting as FSM-authoritative reconciliation
+gastrolog-4vym6	1330	Reframe RemoveVault empty check to consult FSM manifest
+gastrolog-b0o94	1331	Reframe archivalSweepVault to iterate FSM manifest
+gastrolog-3alnf	1332	Split ListChunkMetas into local and cluster variants
+gastrolog-57u9l	1333	Tune PodDisruptionBudget to Raft quorum
+gastrolog-cku75	1334	Implement UI surface for per-node lifecycle state
+gastrolog-4g9i6	1335	Multi-node redeploy regression test
+gastrolog-3hcfm	1336	AllNodes:true ingesters don't start on nodes that join after configuration
+gastrolog-3nrdv	1337	*-up recipes aren't idempotent — destroy existing deployment instead of being a no-op
+gastrolog-4dqfs	1338	New joiners display as raw GLID until async NodeConfig write lands
+gastrolog-9ohip	1339	Removed nodes linger as garbage entries displayed as raw GLIDs
+gastrolog-19qkx	1340	Resource tooltip wraps node names across lines (gastrolog-N becomes gastrolog-\nN)
+gastrolog-40iir	1341	Add sparklines to per-node resource tooltips (CPU/Memory/Storage)
+gastrolog-36cjs	1342	K8s scale-down leaves orphaned Raft members; cluster never auto-removes vanished pods
+gastrolog-2kzb4	1343	Ingester inspector card reports N/N healthy even when one or more nodes are offline
+gastrolog-778iv	1344	Surface time-since-last-heartbeat in inspector for offline nodes
+gastrolog-4iacg	1345	Nodes flap offline/online every ~5s under broadcast jitter (PeerState TTL too tight)
+gastrolog-hlm69	1346	Migrate raw-ticker housekeeping to orchestrator job scheduler
+gastrolog-28o8p	1347	Migrate unreachable_sweep to orchestrator job scheduler
+gastrolog-5npek	1348	Migrate system_raft_learner_promoter to orchestrator job scheduler
+gastrolog-4icsr	1349	Migrate vault_ctl_learner_promoter to orchestrator job scheduler
+gastrolog-2gmpf	1350	Migrate managed_files reconcile to orchestrator job scheduler
+gastrolog-1ia46	1351	Migrate placement reconcile to orchestrator job scheduler
+gastrolog-11bla	1352	Decide migration shape for vault_ctl_leader_manager per-group reconcile timer
+gastrolog-3e571	1353	Design: First-ingester vs all-ingesters fan-out semantics
+gastrolog-3r38a	1354	Design: PendingPulls granularity for Holding-removal acks
+gastrolog-16msa	1355	Design: W-of-N semantics when Receiving membership changes mid-write
+gastrolog-9dork	1356	Design: Reconcile triggering policy and heuristics
+gastrolog-5gkxp	1357	Design: Entry-node fan-out semantics (selection, retry, partial-write recovery)
+gastrolog-4cxw0	1358	FSM: Receiving/Holding placement schema + commands + snapshot extensions
+gastrolog-5pn44	1359	Orchestrator-driven fan-out to Receiving with W-of-N ack accounting
+gastrolog-37k2b	1360	Set-diff reconcile via EventID Merkle summaries
+gastrolog-6bt8s	1361	Active-chunk read fan-out across Receiving; extend dedupWindow
+gastrolog-4xdvm	1362	Per-vault W-of-N configuration (system FSM + UI + CLI)
+gastrolog-nd6sz	1363	Migration: per-vault WriteModel (LeaderDriven | FanOut) opt-in
+gastrolog-hshgl	1364	Remove legacy LeaderDriven write path
+gastrolog-n6pah	1365	Integration test: multi-node fan-out write + reconcile
+gastrolog-3yre7	1366	Raft-mediated rotation: invert chunk manager rotation control
+gastrolog-2hjfm	1367	Strip senderChunkID syncing from AppendToVault; remove NeverRotatePolicy
+gastrolog-4t3rs	1368	Cloud upload coordination: gate by vault-ctl Raft leader
+gastrolog-3vhu4	1369	Receiver-driven catchup via PendingPulls (replace leader-initiated ScheduleCatchup)
+gastrolog-23ups	1370	Rotation hot-path holds chunk-manager mutex across Raft round-trip
+gastrolog-68cfq	1371	Placement-edit commands have no callers; Receiving membership is a no-op set
+gastrolog-4xjlp	1372	Design: seal-time reconcile semantics under partial Receiving reachability
+gastrolog-4m68m	1373	Design: sealed-chunk single-replica read assumption needs reconcile-completion signal
+gastrolog-1ydn7	1374	Document divergence-tolerance contracts: cursor Seek clamp + pre-reconcile in-between window
+gastrolog-4w8sv	1375	Design: MatchResult.NodeID branching — keep primary-routed hop or collapse to direct fan-out from any node?
+gastrolog-1hwwb	1376	Design: Draining node-lifecycle state — thin operator label or first-class orchestrated phase?
+gastrolog-mqxo4	1377	Collapse routing branch into direct fan-out dispatcher (remove MatchResult.NodeID)
+gastrolog-4zbxk	1378	37k2b-a: Seal-time set-hash exchange + W-quorum coordinator + FinalSetHash population
+gastrolog-c86lj	1379	37k2b-b: Merkle slow path for divergence pinpointing
+gastrolog-4t3y4	1380	37k2b-c: Pull-records-by-EventID RPC + receiver-side append
+gastrolog-1gl8p	1381	37k2b-d: Active-chunk iterative catch-up + convergence-progress contract + escape hatch
+gastrolog-2t4f8	1382	37k2b-e: Node-return reconcile + PendingSealReconcile drain
+gastrolog-frced	1383	37k2b-f: gastrolog cluster reconcile <vault> CLI verb
+gastrolog-1cyfg	1384	file.Manager.FillSealed write path: reopen-for-append + PostSealProcess gate
+gastrolog-3ybo0	1385	Gate W-quorum coordinator to proposer via vault-ctl Raft leadership
+gastrolog-wbv7e	1386	CmdBeginSeal freezes local record set on every Receiving member
+gastrolog-3sr88	1387	Vault-ctl Raft groups not replicating across pods — single-node FSM per pod
+gastrolog-2oav7	1388	Stale rotation Receiving snapshot pins new chunks to incomplete placement
+gastrolog-3bbsg	1389	Histogram level breakdown overshoots authoritative count → inspector volume-bar spikes
+gastrolog-4rs46	1390	[V2 P4] Fence coordinator and hint protocol
+gastrolog-1gqh7	1391	[V2 P0.5] Anchor decision lock
+gastrolog-16w8x	1392	[V2 P1] Vault sequence allocator leases in vault-ctl Raft
+gastrolog-69in0	1393	[V2 P0] Scope lock, branch policy, and feature-gate contract
+gastrolog-13g0o	1394	[V2 P5] Materialize and reconcile by sequence coverage
+gastrolog-2zvcm	1395	[V2 P2] Router destination-vault seq assignment
+gastrolog-5e4d0	1396	[V2 P3] Spool ingestion and segment crash-safety
+gastrolog-3c35d	1397	[V2 P0.6] Placement-leader direction lock
+gastrolog-1n79l	1398	[V2 P6] Interface migration for ChunkID/RecordRef assumptions
+gastrolog-41lsj	1399	[V2 P9] UI support for V2 config and observability
+gastrolog-57ji3	1400	[V2 P8] CLI support for V2 controls and inspection
+gastrolog-38rtk	1401	[V2 P7] VaultPlacement.Leader write-path migration
+gastrolog-22d15	1402	[V2 P10] Verification ladder including live k8s
+gastrolog-2bagx	1403	[V2 P3.a] Spool segment format and first_seq identity
+gastrolog-10d5o	1404	[V2 P3.b] Index-last crash recovery and segment reclaim
+gastrolog-24on5	1405	[V2 P1.b] Allocator failover and raftwal verification
+gastrolog-8xy2j	1406	[V2 P2.b] Retention-route destination-vault seq assignment
+gastrolog-7nnzg	1407	[V2 P2.a] Ingest path destination-vault seq assignment
+gastrolog-1z357	1408	[V2 P5.b] Reconcile assigned-missing holes to converge-sealed
+gastrolog-3komk	1409	[V2 P5.a] Sequence-range materialization engine
+gastrolog-1o7hw	1410	[V2 P1.a] Allocator FSM commands and lease epochs
+gastrolog-4cxlf	1411	[V2 P9.b] Inspector UI for allocator/fence/watermark observability
+gastrolog-463d9	1412	[V2 P8.b] CLI inspect for allocator and watermark state
+gastrolog-36sd8	1413	[V2 P8.a] CLI config and gate controls
+gastrolog-1w60p	1414	[V2 P10.a] Unit and multinode verification suites
+gastrolog-5a0wj	1415	[V2 P9.a] Settings UI for V2 configuration
+gastrolog-1cqdh	1416	[V2 P10.b] E2E and live k8s verification runbooks
+gastrolog-25v54	1417	[V2 P6.b] Query/read-path adaptation to new RecordRef model
+gastrolog-12vz9	1418	[V2 P4.a] Replica hint ingestion and stale-overlap rejection
+gastrolog-qzguu	1419	[V2 P4.b] Durable fence publication and audit trail
+gastrolog-fqp1l	1420	[V2 P6.a] Proto and backend migration for async anchors
+gastrolog-2wg3z	1421	Materializer skip burned-tail unassigned gaps
+gastrolog-5nj7s	1422	[V2 P5.c] Spool slot heal for assigned-missing holes (recovery)
+gastrolog-326i6	1423	Durable replica M_r and C_r watermarks
+gastrolog-21fdf	1424	Chunk presence fallback for reconcile probe
+gastrolog-4vkm2	1425	NodeStats FenceHint broadcast and leader ingestion
+gastrolog-1gm1j	1426	Multinode materialize and reconcile verification
+gastrolog-1iale	1427	[V2 P5 completion] Materialize and reconcile debt
+gastrolog-3hidq	1428	[V2 P4 completion] Cross-node fence hint transport
+gastrolog-3rab5	1429	[V2 P0 rework] Sequenced-path guardrail test (no chunk Append)
+gastrolog-1fzrp	1430	[V2 P1 rework] Multi-swath seq allocator per node
+gastrolog-5kzgy	1431	[V2 P0 rework] Write-path design lock and epic realign
+gastrolog-4op5l	1432	[V2 P2 rework] Router swath assign and direct sequenced fan-out
+gastrolog-1iufd	1433	[V2 P3 rework] Spool sequence windows and slots
+gastrolog-2gfl4	1434	[V2 P4 rework] Fence coordinator hole tolerance tune-up
+gastrolog-3xem6	1435	[V2 P5 rework] Materialize EventID canonicalization
+gastrolog-21ptb	1436	[V2 P10 rework] Write-path gate test (4+ node asymmetric ingest)
+gastrolog-3kh83	1437	Joiner ApplyConfig(nil) skips groupMgr wiring — sequenced writes fail on nodes 1+
+gastrolog-3skp7	1438	Sequenced vault: EventID seq conflict under symmetric multi-node ingest
+gastrolog-5lrg7	1439	Migrate vault-ctl Raft FSM command + snapshot encoding from hand-rolled binary to protobuf
+gastrolog-794re	1440	vault-ctl FSM protobuf: proto schema + buf wiring (vaultctlfsm.proto)
+gastrolog-2lz79	1441	vault-ctl FSM protobuf: migrate command encoding (Marshal*/apply* + envelope)
+gastrolog-1n428	1442	vault-ctl FSM protobuf: migrate snapshot encoding (5 sections -> VaultCtlSnapshot)
+gastrolog-62ywk	1443	vault-ctl FSM protobuf: migrate walinspect command decoder
+gastrolog-2q1xq	1444	vault-ctl FSM protobuf: cross-cutting verification (multi-node, replay, benchmark)
+gastrolog-5v38p	1445	Excise hot/warm/cold tier vocabulary (keep cache terminology)
+gastrolog-2m2h5	1446	[V3 prep] Remove abandoned V2 fan-out code
+gastrolog-q9tek	1447	Fan-out V3 pipeline implementation
+gastrolog-5luej	1448	V3 IngestionManager
+gastrolog-3wwtx	1449	V3 DigestionManager
+gastrolog-gg2f3	1450	V3 RoutingManager
+gastrolog-17p1x	1451	V3 SegmentationManager
+gastrolog-2peic	1452	V3 DistributionManager
+gastrolog-6am04	1453	V3 CollectionManager
+gastrolog-3mndj	1454	V3 ChunkingManager
+gastrolog-214bz	1455	V3 pipeline orchestrator integration (Rubicon)
+gastrolog-4svsn	1456	V3 EventID minting contract
+gastrolog-5duaq	1457	V3 IngestionManager ingester reconcile
+gastrolog-64bao	1458	V3 DigestionManager worker pool
+gastrolog-xvhdx	1459	V3 RoutingManager rule evaluation
+gastrolog-gwonk	1460	V3 segment file format
+gastrolog-3ldje	1461	V3 SegmentationManager per-vault writer
+gastrolog-2bxgg	1462	V3 segment metadata publish
+gastrolog-5jljk	1463	V3 segment pull server
+gastrolog-4egsz	1464	V3 pre-head transfer and head promote
+gastrolog-2z41c	1465	V3 CollectionManager log-driven pull
+gastrolog-4mry7	1466	V3 EventID k-way merge (chunk spans)
+gastrolog-3a53d	1467	V3 GLCB build from merge stream
+gastrolog-3scq2	1468	Extract pipeline record domain types (internal/record)
+gastrolog-1tm5k	1469	V3 segment EventID index at close
+gastrolog-25c02	1470	V3 merge key-only ordering (design-notes §37)
+gastrolog-53ron	1471	V3 vault-ctl open-chunk manifest FSM
+gastrolog-uffcg	1472	V3 chunking planner (next ref / rotate)
+gastrolog-5u73c	1473	V3 ChunkingManager build-at-seal
+gastrolog-5i9e6	1474	V3 ChunkingManager leader planner loop
+gastrolog-5x29i	1475	V3 ChunkingManager pipeline harness integration
+gastrolog-6chex	1476	V3 virtual open-chunk query
+gastrolog-5pyl3	1477	V3 vault-ctl segment metadata Publisher
+gastrolog-4ssun	1478	V3 segment SourceTS index tail (sparse, post-EventID index)
+gastrolog-3kx8v	1479	Rubicon A: orchestrator supervisor skeleton and queue graph
+gastrolog-jiwlf	1480	Rubicon B: write path through durable segment
+gastrolog-2z3oa	1481	Rubicon C: distribution and collection on vault-ctl
+gastrolog-hl6cp	1482	Rubicon D: chunking lifecycle on vault-ctl
+gastrolog-5xn20	1483	Rubicon E: clean V3 cutover and cluster acceptance
+gastrolog-2kysn	1484	Rubicon E1: make pipeline sealed GLCB queryable (minimal)
+gastrolog-358ak	1485	Rubicon E2: drain and remove the legacy write pipeline
+gastrolog-18f9r	1486	Rubicon E3: 4+ node cluster acceptance for the pipeline
+gastrolog-3i9nt	1487	Batch vault-ctl pipeline writes to cut Raft quorum round-trips
+gastrolog-5uyy6	1488	Include multiraft traffic in per-peer byte metrics and inspector
+gastrolog-8xnz7	1489	Inspect vault segment staging areas (working, completed, pre-head, head)
+gastrolog-1g31c	1490	Fix routing panic when vault re-registers during live ingest
+gastrolog-3bn3q	1491	Chunk planner loadSegmentViews re-opens every active registry segment per planOnce
+gastrolog-1cedo	1492	Soak test: chunk planner keeps manifest fill pace under sustained ingest
+gastrolog-3vlse	1493	ReleaseSegments leaves segment files in head/ (purge gap)
+gastrolog-4trvb	1494	Pipeline GLCB files on disk without FSM sealed chunk entries
+gastrolog-2vqw3	1495	Wire supervisor queue depths as pressure gate probes
+gastrolog-4tadr	1496	Defer vault-ctl after-restore hook off FSM restore path
+gastrolog-5acbv	1497	Pipeline segment registry: blocking FSM reconcile on vault register
+gastrolog-2o9e9	1498	Multi-chunk search primes one iterator per chunk; reorderByTSWithBounds buffers full chunk in RAM
+gastrolog-2qj7m	1499	Record search routes to vault leader instead of distributing across replica holders
+gastrolog-2p313	1500	Full backend architecture audit (8 criteria)
+gastrolog-4l24u	1501	Audit: vault-ctl ForwardVaultApply lacks read-after-write barrier (extends 2nxij)
+gastrolog-4gp8h	1502	CLI add-storage: NodeId decode mismatch prevents merging existing storages
+gastrolog-2bv1x	1503	StorageIDForNode silent class fallback places leaders on wrong disk class
+gastrolog-5kdzj	1504	Ingester Trigger/TestIngester RPCs are not cluster-first
+gastrolog-3fu9t	1505	Audit: vaultCatchupSweepAll (20s) consolidated ReconcileTick safety net
+gastrolog-576bm	1506	Audit: cloud backfillCloudUploads (5s) compensates missed upload announce
+gastrolog-18k9l	1507	Remediation A: Query index unification
+gastrolog-2e3mt	1508	Remediation B: Vault-ctl read-after-write
+gastrolog-64ipe	1509	Remediation C: FSM-grounded chunk metadata
+gastrolog-36wys	1510	Remediation D: Pipeline event durability
+gastrolog-8gmd0	1511	Remediation E: Compensator retirement
+gastrolog-3471q	1512	Remediation F: Layering and cluster-first transport
+gastrolog-5bfxg	1513	audit-storage-004: scanAttrsViaGLCB full record decode
+gastrolog-jt0l4	1514	audit-storage-006: IndexReader ignores FSM TOC offsets
+gastrolog-enfwd	1515	audit-storage-007: manifest rank nil without local vault instance
+gastrolog-1952x	1516	audit-query-005: distributeChunkRecordsByOverlap FSM estimate
+gastrolog-4of7c	1517	audit-query-006: applyCloudSelectivity local filter ratio scaling
+gastrolog-10fif	1518	audit-query-012: applyRecordOps materializes full search
+gastrolog-3jerp	1519	audit-orch-001: OverlayFromFSM patches follower CloudBacked drift
+gastrolog-5bnxc	1520	audit-orch-002: single cloud-chunk reader — lazy FSM resolver, retire the cloudIdx mirrors
+gastrolog-34kmv	1521	audit-orch-003: retire eager registerPipelineGLCB (five call sites) behind lazy resolver
+gastrolog-2lfjk	1522	audit-storage-008: chunk manager local meta vs FSM projection
+gastrolog-nlepn	1523	audit-orch-014: manifest_reader rank requires local vault instance
+gastrolog-3w8qj	1524	audit-orch-015: dual FSM manifest read APIs
+gastrolog-lh0rp	1525	audit-orch-011: remove legacy CmdDeleteChunk delete-chain residue
+gastrolog-375el	1526	audit-ingestion-008: noopPublisher silently strands segments without vault-ctl handle
+gastrolog-4w1vt	1527	audit-ingestion-010: RequiredHolders nil gate bypass is test-only; make it explicit
+gastrolog-29xpy	1528	sweep-005: 15s placement and FollowerTargets refresh
+gastrolog-3oram	1529	sweep-006: 30s vault-ctl membership reconcile
+gastrolog-1go57	1530	sweep-007: FSM catch-up and leader startup polls
+gastrolog-3klg1	1531	sweep-008: 5ms waitForLocalApply poll after config forward
+gastrolog-3sdnn	1532	sweep-011: 100ms WaitVaultReady poll
+gastrolog-48o1r	1533	sweep-015: 30s unreachable_sweep
+gastrolog-4vg17	1534	sweep-016: 30s learner promoters (cluster-ctl + vault-ctl)
+gastrolog-15nn1	1535	sweep-017: hourly archival transition sweep
+gastrolog-2iwai	1536	sweep-018: daily cloud index/blob reconcile
+gastrolog-1loe9	1537	audit-cluster-005: peer cache reconcile 30s (sweep-009)
+gastrolog-1a18r	1538	sweep-012: duplicate EvictCache retention + cache_eviction
+gastrolog-1ic07	1539	audit-server-003: peer fanout silent partial merge
+gastrolog-20lrg	1540	audit-server-004: partial-result signaling; collectRemotePipeline silent drop
+gastrolog-1ovdy	1541	audit-server-005: configDispatcher sync side effects swallow errors
+gastrolog-1rzdq	1542	audit-ingestion-005: ingester packages import orchestrator types
+gastrolog-1w0k2	1543	audit-orch-012: VaultInstance god object callback sprawl
+gastrolog-1uw1x	1544	audit-orch-013: reconciler holds *Orchestrator
+gastrolog-53lk2	1545	audit-cluster-002: raftwal per-log submit and heap retention
+gastrolog-2qalp	1546	audit-cluster-003: ForwardRPC streaming vs unary handler
+gastrolog-5x2ny	1547	audit-api-006: RetentionRule proto comment vs retention_disposition
+gastrolog-5tz24	1548	Inspector: replication backpressure telemetry (vault + node)
+gastrolog-2npbq	1549	Recover pipeline Active/Sealing chunks after process shutdown
+gastrolog-1dg8z	1550	Isolate Raft transport from ClusterService (dedicated conns + split gRPC stacks)
+gastrolog-16w5j	1551	Cluster: consolidate multiraft and PeerConns into one gRPC ClientConn per peer
+gastrolog-szvq0	1552	Retention-finalized chunks stuck in vault inspector until reload
+gastrolog-4lznm	1553	Retention-finalized chunks stuck in vault inspector until reload
+gastrolog-1lbifx	1554	Derive PeerState liveness from Raft last-contact; remove cluster heartbeat broadcast
+gastrolog-34azvz	1555	Pipeline vaults with cloud_service_id never upload to object storage
+gastrolog-2fvcb5	1556	Parallelize retention record fan-out
+gastrolog-1or7q7	1557	Speed up retention GLCB cursor read/decode path
+gastrolog-1c9f5l	1558	Segmentation writer: commit failure silently kills the vault writer and wedges ingest
+gastrolog-1sylj7	1559	No restart recovery for working/ segments: acked records orphaned after crash
+gastrolog-4mqy06	1560	Missing durability barriers at pipeline commit points (finalize, holder receipt, dir fsync)
+gastrolog-353kwm	1561	Distribution publish batch aborts on first missing-bytes item, permanently stranding batchmates
+gastrolog-1f4149	1562	MergeSpanRefs leaks open segment fds on every GLCB build and open-chunk query
+gastrolog-5zotim	1563	Collection trusts pulled bytes: published checksum never verified; crash-orphaned pre-head file wedges collection
+gastrolog-6wwdos	1564	Chunking planner swallows segment index-open errors: segment never chunked, head purge blocked, zero diagnostics
+gastrolog-5opw43	1565	Cloud-backed chunk object-metadata codec: duplicated magic keys, swallowed parse errors yield zero ChunkMeta bounds
+gastrolog-3wrb9m	1566	GLCB TOC hardening: >4GiB offset panic in unrecovered build goroutine; unvalidated section bounds SIGBUS
+gastrolog-5vwwb0	1567	Fire-and-forget routing fan-out aborts remaining vaults on first dead sink
+gastrolog-1ojsm6	1568	perf: segment append issues 3 pwrites per record on the hot path
+gastrolog-oin19g	1569	perf: build segment indexes in memory at finalize instead of re-reading the file per record
+gastrolog-1rca2d	1570	perf: GLCB build merge reads segments 3 preads per record; re-opens and re-CRCs already-verified segments
+gastrolog-33eabj	1571	perf: retention fan-out materializes each record's attribute map 3x; sweep spawns unbounded goroutines
+gastrolog-47jm3m	1572	perf: segment pull streaming allocates a fresh copy of every 32KB frame (segmentChunkWriter)
+gastrolog-faj2yv	1573	perf: distribution reads whole segment files (full CRC) just to get headers; add a header-only read API
+gastrolog-2m0f75	1574	perf: chunking leader FSM hot paths — triple registry scan per planner step, O(acks x N x refs) release walk, repeated manifest copies
+gastrolog-54mjat	1575	perf: reverse open-chunk cursor re-opens and full-CRC-verifies the segment for every single record
+gastrolog-3qplnz	1576	perf: PromoteToHead byte-copies completed -> head; hard link would eliminate the write amplification
+gastrolog-5kcq5q	1577	Raft heartbeat starvation and leader flapping under retention/pipeline load
+gastrolog-60w4ml	1578	refactor: consolidate the chunking build/seal exactly-once state machine
+gastrolog-3ieb26	1579	refactor: GLCB on-disk format emitted from two hand-synchronized paths (emitBlobDirect/emitBlobStaging)
+gastrolog-466kq5	1580	Collection retry classification depends on gRPC types and error prose from other packages
+gastrolog-5do8sh	1581	Pipeline test hardening: failure injection, corruption, restart, and real-transferrer multi-node coverage
+gastrolog-2v9d67	1582	Dead code sweep: chunk/cloud reader paths and distribution publish leftovers
+gastrolog-29mq6t	1583	Consolidate segment byte-presence probes into paths.FindSegment
+gastrolog-34zx9y	1584	Pipeline terminology alignment: ErrNotRunning lies, undefined home/holder vocabulary, banned synonyms
+gastrolog-3nfvo1	1585	Pipeline config and constants cleanup: unscheduled tickers, untunable knobs, inline magic values
+gastrolog-fjwhbr	1586	Non-passive ingester error exit is logged once and never restarted or alerted
+gastrolog-3fv0dt	1587	Collect pass with partial progress never fires OnPassComplete, delaying chunking wake
+gastrolog-5kjdy6	1588	Structural extractions across pipeline managers (medium refactor backlog)
+gastrolog-i2uman	1589	search: reverse pagination resume drops all remaining local records on page 2+
+gastrolog-4cl2u4	1590	server tests: harnesses missing SegmentsDir and testAfterConfigApply swallows ReloadFilters errors
+gastrolog-2qj3pw	1591	chunking: Manager.BuildOnce bypasses buildRunning single-flight gate (TestPipelineFullPath race)
+gastrolog-21oqqe	1592	retention test: TestSetBindingsHotSwap asserts deletion order that parallel sweep intentionally unordered; fakes data-race
+gastrolog-4fv63d	1593	collection test: TestPipelineCollectionReplicatesToRemoteHome mistakes 4th segment's first pull for a redundant re-pull
+gastrolog-1uemzc	1594	distribution tests: unsynchronized buffer reads race the pull loop under -race
+gastrolog-x5c8ge	1595	distribution: stranded rescan + channel delivery double-publish the same segment
+gastrolog-3rcx9e	1596	chunk/file test: TestImportRecordsDoesNotBlockList is load-sensitive and misses real blocking
+gastrolog-1woee2	1597	chunk/file: glcbDecodedTablesCap is a mutable package global; parallel test mutation races every reader
+gastrolog-3n6equ	1598	chore: gofmt drift sweep across backend/internal (143 files)
+gastrolog-4tdbzb	1599	routing census: TestStrategyDistribution not updated for GetPipelineBacklog (RouteLocal 46->47)
+gastrolog-38snf4	1600	orchestrator: TestOrchPipeline_ClusterIngestToSealedGLCB misses 1m GLCB deadline under full-suite load
+gastrolog-2qqp8l	1601	vaultraft: TestReliability_Failover_FollowerDown_QuorumHolds fails with 'leadership lost while committing log' under load
+gastrolog-33bkl7	1602	query: multi-vault merge under Limit returns later local records before earlier cloud-backed records
+gastrolog-4eh5ns	1603	Pipeline throughput metrics: per-vault append rate and routing rate in NodeStats rolling windows
+gastrolog-1io54g	1604	Raft followers lose live leaders under bulk-fsync load despite heartbeat fast path — pin the liveness leak
+gastrolog-10n6k8	1605	Vault pipeline stage throughput: collection and seal rates alongside append (vault card three-stage readout)
+gastrolog-67c9b0	1606	Chunks pinned in 'sealing' forever: referenced segments purged cluster-wide before their manifests built — possible post-accept loss
+gastrolog-5034va	1607	retention: route-disposition fan-out is shutdown-blind — per-record warn flood and silently burned one-shot routing gate
+gastrolog-50m2vi	1608	data race: RewireVaultFSM (collection+chunking) mutates vault cfg while workers read it after vault-ctl snapshot restore
+gastrolog-1b51yf	1609	seal path blocks on full collection pass per chunk: CollectOnce in flushHeadPurgeForManifest collapses seal throughput under backlog
+gastrolog-699s7p	1610	recovery re-derives IngestTSMonotonic by touching every record frame — minutes per large GLCB, re-triggered by the 20s catchup sweep
+gastrolog-3wnix8	1611	System inspector node card: odd THROUGHPUT section — raw truncated vault GLIDs as row labels, flat underscore spark artifacts
+gastrolog-4deb9e	1612	vault Throughput table: STATUS column starved for width; misleading 'backlog: 0 segments eligible' note
+gastrolog-5a9700	1613	cloud backfill 'chunk not found' for chunks whose GLCB is on disk — post-restart registration/lookup gap, endless 5s retries
+gastrolog-4c72hr	1614	retention route fan-out: monolithic concurrent chunk drains thrash the page cache and trigger election bursts; re-route throughput ~5k/s
+gastrolog-2usqfx	1615	publish idempotency includes per-attempt PublishedAt — every catch-up re-publish conflicts forever, retry storm into vault-ctl leader at startup
+gastrolog-5bj9lu	1616	configurability backlog: expose the tuning constants hardcoded during the seal/liveness work
+gastrolog-rk593l	1617	node hard-hang: entire Go runtime parked (all 27 Ms in pthread_cond_wait) seconds after winning leadership — pprof dead, no recovery
+gastrolog-3wpfet	1618	self-deadlock on rejoin: reloadPipelineFromConfig runs ctl-restore reconcile under o.mu write lock; isPipelineIngestVault RLocks the same mutex — node bricks
+gastrolog-2xog2h	1619	concurrent map write crash: startup applyVaults route reload runs without o.mu while FSM config dispatch reloads concurrently
+gastrolog-4bl9xx	1620	planner references single-copy segments — one node's absence wedges the entire vault's serial seal queue
+gastrolog-4elpu1	1621	rate-limit unavailable-holder retry logging: 300k+ identical warn lines during a 6h blocked build
+gastrolog-16hruo	1622	terminology review: adjudicate remaining uses of 'tier' in code — concept ban, not lexical purge
+gastrolog-mliwrd	1623	cluster ingest/route EWMAs show impossible rates (3-4x source max) — summed series unguarded against peer-stats reappearance jumps
+gastrolog-1xee1s	1624	record-path allocation churn: 233GB garbage per soak run drives multi-second GC sweep STWs — the remaining real election-churn cause
+gastrolog-o6plq9	1625	configurable Raft failure-detector timeouts (flag + GLOG_ env): operator lever for substrate stall tolerance
+gastrolog-4olqp6	1626	manifest OpenedAt stamped with segment PublishedAt, not open-time wall clock — max-age rotation misfires under seal lag, flooding tiny chunks
+gastrolog-1ug3rq	1627	node-2 hard deadlock: orchestrator o.mu read lock orphaned — whole node wedges, vault-ctl FSM appliers stall cluster-wide
+gastrolog-31sicj	1628	stranded-segment rescan re-publishes RELEASED segments — planner re-chunks already-chunked data (duplicate chunks) after node rejoin
+gastrolog-2rihvq	1629	zombie Sealing chunks: 539 pre-restart chunks wedged in state Sealing forever; verify 14:02-15:55 ranges still whole, then reconcile/expire the entries
+gastrolog-50wu8n	1630	excise local chunk-file compression — dead concept from the pre-v3 architecture, still canonized in docs and carried by UI/proto/scheduler
+gastrolog-4fzwu3	1631	inspector: per-node seal pips replace chunk status + replica badges — full lifecycle grammar (fill/drain), ghost pip, blob mark
+gastrolog-v3av33	1632	segment replication throughput ~850 rec/s against a single origin — chunking (holder-gated) and pour drain now capped by it
+gastrolog-11y2iv	1633	record read-path allocation churn (1xee1s phase 2): eliminate per-record attrs maps and frame-body allocations — the remaining GC-stall driver
+gastrolog-1i4j6x	1634	excise all 1,282 tracker issue-ID references from source comments — inline the load-bearing reasons, delete the decorative rest
+gastrolog-29380r	1635	alarm management redesign: bring the alert system in line with EEMUA 191 / ISA-18.2 principles
+gastrolog-2o2lpc	1636	vault instance roles are dispatch-only: a missed/raced role update leaves a vault leaderless forever — retention, backfill, and follower targets all silently stop
+gastrolog-2kmgj6	1637	lazy external-GLCB resolution at lookup time — replace eager registration (vision: sub-3s startup, no warm-up windows)
+gastrolog-ovinv7	1638	pipeline vaults have no GLCB replica catch-up: a home that misses builds (or loses disk) can never recover chunk bytes — retention/queries on it starve, replica accounting overstates durability
+gastrolog-4s3i4y	1639	audit: sweep design-doc capability tables for designed-but-unimplemented consumers (the GLCB byte-replication pattern)
+gastrolog-1txt65	1640	holder accounting survives byte loss: FSM lists a home as holder for chunks it no longer has — replica counts overstate durability
+gastrolog-2dtiel	1641	retention-aware GLCB replica catch-up: skip pulling sealed chunks already past their retention window
+gastrolog-5hj8s3	1642	seal pips: per-node copy-seal-running signal and uploading blob-mark variant
+gastrolog-328qi5	1643	cluster init fails with widened raft timeouts: bootstrap leadership wait hardcoded at 5s, below the first election window
+gastrolog-67s5or	1644	holder receipts earn only via the 20s sweep — replica pips staircase 4→1→2→3→4 after every seal; ack event-driven at registration instead
+gastrolog-1ipk5c	1645	pipeline backpressure: every stage bounded, ingest admission governed by downstream backlog — unbounded head/ growth filled the disk and crashed 3 of 4 nodes
+gastrolog-1ts520	1646	no disk-space guard or alarm: cluster burned 60GB/h of headroom for hours in silence, then panicked on WAL ENOSPC
+gastrolog-423tpt	1647	chunking throughput regression under sustained load: build/seal/purge rate halved after ~3h, never recovered
+gastrolog-36ba70	1648	completed/ segments leak from cluster start: 23GB/2,392 segments accumulated in 8h independent of the head/ stall
+gastrolog-5jobl5	1649	per-vault disk-guard limits: warn/floor configured on the vault, evaluated per placement-storage volume, enforced per vault destination
+gastrolog-38bm9t	1650	disk protect gates the front door only: collection pulls and GLCB builds keep writing on a full node, and its stalled receipts drag every node's backlog up
+gastrolog-20ywka	1651	vault max size: per-vault byte budget as an admission limiter — cap-and-refuse alongside warn/floor free-space thresholds
+gastrolog-67gvjo	1652	disk protect release thundering-herd: all deferred work fires at once, blowing through floor + hysteresis in one sampling window
+gastrolog-27tiza	1653	log message overhaul: fix misleading semantics and add missing diagnostic context across the codebase
+gastrolog-3mnjlo	1654	all-nodes ingester not started on one node after full-cluster restart — no reconcile, no alert
+gastrolog-3vu7xl	1655	ghost manifest refs: stale planner ref lands after segment release, wedging the seal queue permanently
+gastrolog-68wsli	1656	seal-pip count flaps during placement transitions — placementNodes and chunk rows read different config snapshots
+gastrolog-2d35dc	1657	placement leader-hold guard inert during the 0-5min pre-Unreachable window — leadership moves off a transiently-absent node in ~26s
+gastrolog-27czpq	1658	rejoining node never deletes segments superseded while it was down — release effect missed on FSM snapshot catch-up, orphan completed/ files leak forever
+gastrolog-45ywhx	1659	inspect vault reports 0 chunks / 0 records against a vault with 75 sealed chunks on disk — and CLI has no residency display (UI/CLI parity)
+gastrolog-4pq56v	1660	consolidate the 7 vault-catchup sweeps into one reconcile pass — single FSM-entry walk + single disk walk per tick
+gastrolog-4r784a	1661	per-stage pipeline throughput metrics: build/seal/purge/collection rates as first-class observability
+gastrolog-1vepg0	1662	segment SegmentChecksum is content-blind: CRC32 linearity cancels frame content — same-length substitution passes every verify
+gastrolog-5gmb99	1663	Reader.PrewarmSequential has been a production no-op since gastrolog-1io54g landed — retention GLCB page-cache warm never ran
+gastrolog-66hmx3	1664	Crash mid-seal wedges the chunk permanently: data.glcb.tmp survives the startup sweep sealToGLCB relies on
+gastrolog-54kqlj	1665	Data race: collection.CollectOnce reads v.stopWorker outside m.mu while startWorkerLocked writes it under the lock
+gastrolog-687m11	1666	Corrupt existing GLCB: BuildOnce silently rebuilds while RecoverOnce errors and never rebuilds — pick one recovery story
+gastrolog-1zp93h	1667	Collapse segment header V1/V2 format versioning — formats stay V1 until v1.0.0
+gastrolog-5czujv	1668	Cloud endpoint refusal should surface in the frontend first, backend as backstop
+gastrolog-130ff7	1669	internal/index/file/tsidx duplicates the 12-byte TS-index wire layout — consume internal/tsindex
+gastrolog-2zvfp2	1670	distribution.Manager.RetireSegments bypasses vaultDist encapsulation — reaches into v.mu/v.segments/v.retired directly
+gastrolog-cqz1ef	1671	planCatchUp calls newPlannerPass without planMu despite noteUnderReplicated's caller-holds-planMu contract
+gastrolog-5sdzfv	1672	Naming divergence sweep: Dropped vs Unmatched counters, retired 'filter set' vocabulary, UL consistency stragglers
+gastrolog-57warp	1673	Delete dead frontend code: VaultParamsForm.tsx and any other unreferenced modules
+gastrolog-46t7y1	1674	UI cannot set a GCS endpoint although the backend accepts and validates one
+gastrolog-4cxvdi	1675	Intermittent chunking test failures under -race/load: BuildOnce head purge skipped; FSM-replay recovery wait
+gastrolog-108nlc	1676	addCloudParams never forwards credentials_json/container/connection_string — GCS explicit-credentials and Azure vault binding broken
+gastrolog-5h1uq2	1677	Orchestrator reliability-family tests starve under multi-suite CPU contention — structural fix, not timeouts
+gastrolog-7au6u9	1678	Cloud-service config accepted without validation — provider params checked only at vault init, never at config time
+gastrolog-2as548	1679	Collection pulls intermittently fail checksum verification, then heal on re-pull — find why pulls observe mismatched segment bytes
+gastrolog-3241bv	1680	Test-suite runtime budget: fast default tier (-short) vs full acceptance tier — a dev loop measured in seconds, not minutes
+gastrolog-1pqndk	1681	vaultraft reliability harness starves under full-suite load — needs the 5h1uq2 progress-based-wait treatment
+gastrolog-m409kn	1682	Extract a generic RateSeries type: one encapsulate-and-encode unit replacing the tx/rx-pair window, 5 store maps, and 9 hand-rolled ThroughputRate literals
+gastrolog-3s26vr	1683	Post-restart: node serves 0 records for a chunk that is sealed/N on every node — lazy resolution total stall (~1 in 8)
+gastrolog-5nvb4y	1684	Finish the razor demotions: channel-pressure and raft-wal-latency are not alarms
+gastrolog-3umkj3	1685	AlarmType catalog: registry, Set->Raise migration, consequence-based priorities, alarm/event/metric vocabulary
+gastrolog-4wvxqh	1686	Chattering suppression: DelayOn / DelayOff / Latching primitives in the alarm collector
+gastrolog-1z5gg4	1687	Alarm lifecycle: ack/shelve state model, proto, RPCs, cross-node ack fan-out, UI controls
+gastrolog-1m3e0d	1688	Event journal: bounded ring buffer, ListEvents RPC, UI page
+gastrolog-424273	1689	Alarm rate self-monitoring: rolling rate gauge, alarm-flood meta-alarm, same-type flood collapse
+gastrolog-3phtqv	1690	Razor demotions round 2: ingest-pressure and self-ingester-drops are not alarms
+gastrolog-155wiz	1691	Extend the alarm catalog: 11 raised alarm types have no row, 2 rows have no code
+gastrolog-65riw5	1692	Retention destroys chunks unrouted on unreadable cursor or missing vault instance, with no alarm
+gastrolog-69q5s6	1693	archival_sweep passes untyped int literals as alert severity
+gastrolog-1cruar	1694	Alarm priority: how should types whose severity escalates at runtime be modelled?
+gastrolog-aop1yc	1695	drainExcessChunks forks the retention path: throwaway runner bypasses disposition gate and unreadable-retry state
+gastrolog-5ct2av	1696	Disk-protect deadlocks route-disposition retention: the only thing that frees space is disabled until space frees
+gastrolog-5wh571	1697	inspect vault renders SEALING chunks as "active": the badge reads a legacy bool with a binary else
+gastrolog-33d9n2	1698	Alarms are UI-only: no CLI surface exists, so a frozen cluster has no operator window
+gastrolog-2b2yyy	1699	cluster.sh creates vaults with no size budget, so the soak cluster's only bound is the disk itself
+gastrolog-2nr3aa	1700	config export omits routes despite claiming to export full configuration — an export/import round-trip loses all routing
+gastrolog-4j1e6y	1701	Product defaults policy: unset must not claim a finite shared resource without bound
+gastrolog-364b57	1702	Defaults audit: classify every configurable knob against the four criteria; produce the matrix
+gastrolog-1epfgb	1703	max-size product default: 1 GiB applied at vault creation, explicit 0 rejected, unlimited is a large explicit number
+gastrolog-338j51	1704	cache-budget default: apply the defaults policy to the vault cache budget
+gastrolog-1qd5wz	1705	memory-budget default: apply the defaults policy to memory-vault budget
+gastrolog-etcjdx	1706	Store all operator-authored config quantities as strings (sizes/durations), resolve at use
+gastrolog-2et3wn	1707	Ingester config forms lack a ?-help link to their per-type help page (12 of 13 missing)
+gastrolog-3kmvhk	1708	Inspector detail views lack ?-help links; only the entity pane headers have them
+gastrolog-4rdb9f	1709	Ingester rebuild races the shared Alive flag: a stale run's deferred false clobbers the new run, ingester-not-running lies until the next rebuild
+gastrolog-1xl29s	1710	Retention sweep goes fully silent when rules resolve to nothing — a vault with retention configured can stop enforcing it with zero log lines and no alarm
+gastrolog-4ryguo	1711	Cloud backfill retries a registration-missing chunk every 5s forever — no repair, no backoff, no alarm, scheduler log spam
+gastrolog-5ofi0f	1712	Vault settings help text: 'Leave empty for unlimited' is false; 'inherit the node default' sentences are redundant
+gastrolog-33ul6h	1713	Fold the vault max-size budget into retention policy — one size concept, one measurement, bound-by-default preserved
+gastrolog-2mrfdw	1714	Remove the GLOG_DISK_FREE_WARN / GLOG_DISK_FREE_FLOOR env overrides — the config store is the threshold channel
+gastrolog-5yfaqj	1715	Refusal generalizes to all retention policy bounds, as an optional per-policy property
+gastrolog-9akebz	1716	Disk free warn/floor move to storage — vaults inherit the refuse signal, the inspector details name the causes
+gastrolog-3cobq4	1717	Storage inspector — per-node view and an entity list like vaults, fed by published guard state
+gastrolog-3ly433	1718	Flaky TestPipelineCollectionReplicatesToRemoteHome: quiesce races the final segment publish
+gastrolog-5e04ld	1719	audit-ingestion-006: metrics ingester still imports orchestrator (VaultSnapshot); narrow the stats interface
+gastrolog-5sg4w1	1720	Non-pipeline SealActive strands vault-ctl FSM entries in Sealing — legacy path or live bug?
+gastrolog-35ygqv	1721	Multi-step archival chains stall: current storage class shadowed in a node-local map, not the FSM
+gastrolog-235dm7	1722	Stable-leader rebalance leaves stale pending-delete acks to the backstop tick — wire the event
+gastrolog-3hwngy	1723	Flaky: TestBackfillCloudUploads_DeduplicatesPendingJobs gates on scheduler timing
+gastrolog-42nt6m	1724	Flaky: TestOrchRel_RankLookupsAcrossVoters fails under parallel load
+gastrolog-1rw6df	1725	Joiner self-registration races raft-config backfill: leader address unresolvable in the post-WaitForLeader window
+gastrolog-68sfsl	1726	Cloud-backed vault chunking starves in steady state: collection/plan/seal completes only on leadership-gain bursts
+gastrolog-cnhl82	1727	vault-bound-capped alarm references a retention-deferred alarm that never exists
+gastrolog-25g28f	1728	Single-holder segments are unchunkable until shed: second-holder delivery vs the min-2 gate
+gastrolog-1png9r	1729	Cloud-backed vault + delete-disposition give-up TTL is a silent-shedding config trap: warn/veto/surface
+gastrolog-40anrs	1730	segmentation.Manager startup race: Register can observe 'exited' state while Run is starting
+gastrolog-2y7wd2	1731	Listener-ingester test harnesses: port close-rebind steal race + multi-listener readiness-order race (class sweep)
+gastrolog-69sjlj	1732	Scheduler check-then-act siblings: TOCTOU claims, Describe-after-schedule leaks, and a duplicate inflight map
+gastrolog-4yzpcj	1733	Backend test feedback loop: ~500s orchestrator package forces statistical instead of deterministic validation
+gastrolog-4apz3y	1734	SealVault RPC is a silent no-op for pipeline vaults — returns sealed_count 0 and seals nothing
+gastrolog-27bt4x	1735	Seal interrupted between BeginSeal and PostSealProcess cannot resume on pipeline vaults (Sealing is overloaded)
+gastrolog-1scomn	1736	Scheduler.HasPendingPrefix checks completed[] by the wrong key; decide whether RunOnce should refuse same-name overwrites
+gastrolog-kl8c3s	1737	PutVault accepts placements — a second writer to placement-manager-owned state
+gastrolog-68y1vn	1738	Placement reconcile never re-places a departed vault LEADER — ghost placement pinned forever
+gastrolog-53wl3o	1739	raftgroup.seedGroup discards a late-joining voter on ErrCantBootstrap — silent permanent loss
+gastrolog-wj37g7	1740	internal/server is now the test long pole (~115s) — it still waits real 15s/60s cron ticks
+gastrolog-1abzem	1741	vault-ctl Raft apply pump deadlocks against the orchestrator lock: onSeal takes o.mu on the pump while an appender holds it awaiting that same apply
+gastrolog-3kcr1u	1742	retentionRunnerFor rewrites runner fields with no runner.mu: torn disposition/rules read feeds the chunking give-up bound that decides shedding
+gastrolog-19wmgn	1743	o.sysLoader is written unsynchronised by test harnesses while scheduled sweeps read it: the race detector is unusable on internal/orchestrator
+gastrolog-231eli	1744	Inspector offline counter is invented in the browser: OfflineBadge times from Date.now() in a module-level Map, not from cluster truth
+gastrolog-617qns	1745	Retire VaultConfig.Placements: 48 readers consume a mirror of placement truth instead of reading the owner
+gastrolog-108bcg	1746	StorageClass names two different things: uint32 local class vs string cloud archival tier — CloudService carries both
+gastrolog-4j7srt	1747	config export silently omits every lookup table, and the round-trip test is structurally blind to it
+gastrolog-7eu4nt	1748	PutLookupSettings silently discards entries with an empty file_id and returns success
+gastrolog-5x40ki	1749	glid.MustParse in the lookup out-converters panics the settings endpoint on a file_id the write path accepted
+gastrolog-68dusi	1750	One-time jobs report no progress and leave no completion record: every post-seal, replication, GLCB build and cloud upload is invisible to the Jobs inspector
+gastrolog-3xr5dk	1751	schedulePostSeal claims no job name: a second post-seal for the same chunk rebuilds the GLCB and re-announces
+gastrolog-4dr79b	1752	retention route fan-out logs one WARN per chunk for a standing condition; the transfer path throttles the same event
+gastrolog-v6nf71	1753	Sealing entries have no steady-state resume: a chunk stranded mid-seal recovers only on node restart
+gastrolog-3ba5ei	1754	Vault-ctl announce failures are swallowed: a seal can complete while the manifest stays Active, permanently and silently
+gastrolog-vl2p98	1755	Remove the 1GiB DefaultVaultMaxSize: a vault with no stated max_size silently gets a refuse bound stricter than any operator-written policy
+gastrolog-17s8rn	1756	Retention retires an already-eligible backlog at ~1 chunk per 24s instead of clearing it
+gastrolog-6ckv0y	1757	Retention disposition is captured per sweep, not per chunk: a long sweep keeps routing after the operator switched to delete
+gastrolog-1jnfco	1758	Vault config changes are not logged: a disposition flip leaves no trace, unlike ingester changes
+gastrolog-4jh4mb	1759	Vault-ctl apply forwarding drops announces during a leadership transfer: only ErrNotLeader is forwarded
+gastrolog-1aucey	1760	Scheduler publishes JobEventScheduled after the job may already have finished: subscribers see failed-then-scheduled
+gastrolog-3vixr2	1761	frontend has no structure for preventing layout shift: live values wrap, jitter and mount/unmount with no shared owner
+gastrolog-301bhi	1762	locally-originated broadcasts don't reach local subscribers, so every event consumer needs a second local wiring
+gastrolog-alj79b	1763	GetRouteStats and buildRouteStats duplicate the cluster route-stats merge verbatim
+gastrolog-82ym41	1764	port availability checks ignore the ingester's node assignment: live check and save-time validation both answer for one arbitrary node
+gastrolog-3qko4v	1765	orchRel harness: default-vault test helpers silently read the wrong vault in multi-vault tests
+gastrolog-5s50ta	1766	chunking alarms are unreadable to operators: raw GLIDs, min(2, placement) in the UI, and the loss buried mid-sentence
+gastrolog-44yl6w	1767	raftwal compaction gate counts the reserved spare, so every log truncation triggers a full compaction
+gastrolog-23iln4	1768	raftwal: retire monolithic WAL compaction; reclaim dead space by oldest-first segment scavenging
+gastrolog-67uqn4	1769	Cloud GLCB transport: per-section zstd frames with a raw tail directory, enabling ranged section reads
+gastrolog-3zkxa6	1770	raftwal has no group-deregistration path — a removed vault's group pins its registration and stable keys in the WAL forever
+gastrolog-4u0vbj	1771	raftwal: drained-unlink loop runs one full-index verification scan per segment, so a mass-truncation pass is unbounded
+gastrolog-27m1z0	1772	raftwal: a persistently failing segment unlink stalls reclamation with no alarm or log line
+gastrolog-5rumrt	1773	raftwal: cover InstallSnapshot-driven follower log compaction (fully-truncated follower shape) in the multi-node harness
+gastrolog-1na54k	1774	raftwal: test-hygiene sweep after the reclamation redesign
+gastrolog-32bvt2	1775	count formatting caps at millions while the byte formatter family handles full uint64 — routed totals render as "25561.2M"
+gastrolog-3nxds3	1776	raftwal: declare GroupStore a MonotonicLogStore; make whole-index DeleteRange a map swap
+gastrolog-20y2vc	1777	settings & inspector comprehensibility — the UI must carry understanding structurally, not through prose
+gastrolog-31b476	1778	audit: walk every settings card and inspector view for surfaces that require internals knowledge to parse
+gastrolog-4wfwfo	1779	transfer-target picker: empty dropdown never names the eligibility rule that emptied it
+gastrolog-68e1n8	1780	bump go.mod to go 1.27; sweep the findings the golangci-lint 2.13 upgrade surfaced
+gastrolog-5yuag7	1781	Security audit 2026-08: remediation
+gastrolog-3wz35r	1782	Raft lane gRPC stacks require no client certificate — unauthenticated FSM injection over the cluster port
+gastrolog-5y2xqz	1783	Chart tooltips render log-derived values as unescaped HTML — stored XSS that steals operator tokens
+gastrolog-4965zz	1784	Ingester inputs are unbounded and no listener goroutine recovers — one crafted frame kills the node
+gastrolog-2ylw7n	1785	Cloud storage credentials are returned in plaintext on every config read and write
+gastrolog-4d7frx	1786	Authorization is a single admin allowlist with ~20 gaps — invert to deny-by-default with per-handler requirements
+gastrolog-566rxk	1787	Cluster identity: per-node certificates, rotating join token, CA key handling, enrollment leaf verification
+gastrolog-6c0cbt	1788	Aggregating pipelines ignore result limits — one legitimate query exhausts node memory
+gastrolog-593xl2	1789	SSRF: TestHTTPLookup and HTTP lookup tables fetch caller-supplied URLs with no destination validation
+gastrolog-5ngvsn	1790	No ReadTimeout/WriteTimeout/IdleTimeout on any http.Server — slowloris against the API listeners
+gastrolog-2cwyrr	1791	Dependency vulnerabilities: 10 reachable Go CVEs including a gRPC authorization bypass, plus frontend advisories
+gastrolog-696r6m	1792	Session lifecycle: logout does not revoke the access token; refresh rotation is not atomic
+gastrolog-txmm4q	1793	Peer GLCB pulls skip the SHA-256 the manifest already carries; cloud-download verification silently skips
+gastrolog-30futr	1794	Secrets at rest: config-store encryption, file modes, secrets off the command line
+gastrolog-5mi6pl	1795	Response hardening: CSP, HSTS, error-text leakage, open redirect, login timing side-channel
+gastrolog-50bm41	1796	--no-auth has no guard against non-dev use; auth enforcement fails open when the token store is nil
+gastrolog-54gnay	1797	Ingester TLS coverage: several offer none; Docker allows disabling verification; Kafka/MQTT lack custom CA and client certs
+gastrolog-68noau	1798	CI workflows have no explicit permissions block
+gastrolog-3g1q3x	1799	Data files rely on directory permissions rather than their own modes; abandoned raft backups are never cleaned
+gastrolog-2hpqlh	1800	laneDynamicCreds falls back to insecure credentials when cluster TLS state is unloaded — silent plaintext downgrade
+gastrolog-21wrzq	1801	Self-host the webfonts — the embedded UI fetches CSS and font files from Google at runtime
+gastrolog-9z1xme	1802	Server.Handler() diverges from the real serving chain — tests through it see no security headers, CORS, rate limiting or compression
+gastrolog-16yuu7	1803	internal/server tests have an unsynchronized counter in a test double — the package cannot be gated under -race
+gastrolog-w9p7zx	1804	PutCloudService merges credentials against the receiving node's replicated view — a stale node can store empty credentials
+gastrolog-1rc7fs	1805	setupMultiNode shares one config store across all nodes — multi-node tests cannot exercise replication or per-node views
+gastrolog-5yv1pk	1806	Watch procedures are authenticated while their Get equivalents are admin — same data, opposite levels
+gastrolog-5wnfny	1807	TestHTTPLookup takes headers and response paths from the wire — replay a stored lookup with attacker-chosen headers
+gastrolog-2ar4vq	1808	RDNS lookups spend no outbound budget and have no concurrency cap
+gastrolog-5jkwx6	1809	Distributive aggregates force a cluster-wide gather — avg, count and sum could combine per-node partials
+gastrolog-4aqnod	1810	Cluster pipeline fan-out gathers the whole match set instead of streaming it through the transform
+gastrolog-12h2qe	1811	collectRemote waits for each remote stream to finish before returning its iterator — unlimited queries stall at ~3200 records per vault
+gastrolog-3j1yp8	1812	A capped timechart answers from local data alone on a coordinator, with no truncation flag
+gastrolog-2w27ha	1813	Support pagination under order=source_ts with the canonical resume cursor
+gastrolog-3nbti9	1814	Resume inside a source_ts tie group drops the rest of the group — every page boundary under second-granularity timestamps
+gastrolog-5vj9nz	1815	gastrolog query exits 1 on every successful aggregation because table results are not counted
+gastrolog-1j9xjg	1816	Searches spanning more than 64 sealed GLCB chunks on a node fail: the mapped-blob LRU closes the blob it just mapped, and the error is reported as a missing legacy file
+gastrolog-3la0mg	1817	A vault that fails every query raises no alarm, and validate certifies it healthy
+gastrolog-bqhoiv	1818	seal reports 'Sealed 0 active chunk(s)' on a vault whose pipeline chunk is active, and non-home nodes log EnsureSealed failures for every seal
+gastrolog-320q5l	1819	Every filtered pipeline query that fans out to a remote vault fails to parse on the remote: the coordinator forwards the filter behind a pipe
+gastrolog-4nfjbv	1820	Non-home nodes warn 'pipeline rewire after config reload failed: unknown vault' every 15 seconds, forever
+gastrolog-1ik5nj	1821	Paginating through a remote vault duplicates or drops every record that shares a timestamp with a page boundary — in the default ordering
+gastrolog-216idr	1822	The CLI's Unix socket is served without the routing interceptor, so every owner-routed RPC runs locally and fails on any node that does not hold the resource
+gastrolog-1a7asq	1823	Pipeline-sealed chunks never get their secondary indexes built — filtered searches scan them until an operator runs reindex
+gastrolog-2woug2	1824	Cross-node stats merge matches aggregate columns by name and applies post-stats operators per node before merging
+gastrolog-50pts0	1825	A non-streamable pipeline without an aggregate (| dedup) answers from the coordinator's own records only
+gastrolog-5ug4u4	1826	Filters are forwarded to remote nodes in a diagnostic print form the parser reads as a different query: free-text, phrase, regex and glob searches return only the coordinator's own matches
+gastrolog-2gwebg	1827	An empty value in a key=value filter behaves as key-exists, and key!="" matches the same records as key=""
+gastrolog-5fdlxx	1828	order=source_ts applies the ingest time window to source timestamps in the rank scanner, so records outside it on the source axis silently vanish
+gastrolog-1u1vgp	1829	Paging a vault's active chunk on the node that holds it loses the first record of every page: the manifest cursor seeks one position past the resume point
+gastrolog-5c22pm	1830	order=source_ts over a pipeline vault's active chunk yields write order: the chunk has no source index yet and nothing sorts it
+gastrolog-1irapg	1831	Open-chunk positional reads are still 1-based one layer below the cursor
+gastrolog-4cu2h3	1832	Missing-chunk-file detection matches error prose and exists as two identical copies
+gastrolog-qgto3n	1833	The attribute hard limit in the default rotation policy is a stub that ignores attributes
+gastrolog-2vfbq8	1834	RF-partitioned sealed search is dead code behind a constant false
+gastrolog-4znsao	1835	A timechart whose range is derived from chunk metadata drops the newest record
+gastrolog-2vqra8	1836	Sweep the hand-synced copies: seventy-one comments say a list or value is kept in step with another by hand
+gastrolog-36hckv	1837	internal/orchestrator tests mutate live orchestrator state from the test goroutine — five races keep the package off the -race detector
+gastrolog-4f4hr4	1838	Settings and inspector render as editable for non-admin users — inputs, Save and Delete buttons all offered, every write refused
+gastrolog-65s8dm	1839	Merge AGENTS.md into CLAUDE.md, rename to AGENTS.md
+gastrolog-2tjodn	1840	CLI streaming commands send no Authorization header
+gastrolog-ba8uj9	1841	Node certificate renewal: shorter validity, automatic reissue
+gastrolog-62uioy	1842	External CA as a deployment mode
+gastrolog-3lwx01	1843	raftwal four-node integration tests connect peers before bootstrapping, so a node can be voted at before it bootstraps
+gastrolog-5w5wh5	1844	chatterbox TestRun_ConcurrentIngesters measures concurrency with a stopwatch
+gastrolog-4qnfwt	1845	pipeline TestPipelineFullPath waits on a 2s deadline for an fsync count that may not be guaranteed
+gastrolog-15dz46	1846	collection TestCollectOnceWaitersShareWorkerPass synchronises its setup with a sleep, and blames the coalescer when the sleep is short
+gastrolog-4fzrwl	1847	Vault-ctl apply forwarders chase a stale leader once and give up
+gastrolog-1k14hr	1848	Consolidate test wait helpers and bound sleep-based synchronisation
+gastrolog-4af9s3	1849	chatterbox identity test races a 1s bound against dead snake_case params and the 1s default interval
+gastrolog-4gvyw7	1850	scatterbox TestBurstMode races a 30ms wall-clock window
+gastrolog-26gdte	1851	Reliability: completed-segment registry stalls with trailing records stuck in an active chunk
+gastrolog-1px4eu	1852	Reliability: post-churn records stall short of searchable on the joined home
+gastrolog-4ff1ns	1853	Query returns duplicated head records and missing tail records around a seal under contention
+gastrolog-1i96rm	1854	Flake: TriggerArchivalSweep concurrent triggers fail to coalesce under package contention
+gastrolog-3j5wqq	1855	Vault delete can panic a node: raft-lane registry double-closes a self-closed listener
+gastrolog-29khxy	1856	Node startup wedges on serial stale-alive clears and probe-loops during a rolling restart
+gastrolog-43opd5	1857	Cloud vault registration blocks the dispatcher and registry lock across store dials: one blackholed S3 endpoint silently stops ALL ingest on the node
+gastrolog-2d73dl	1858	Certificate manager: runtime cert changes reach only the RPC-serving node, and boot keys the manager by ID while reload keys by name
+gastrolog-sljg18	1859	Fresh joiner never gets ApplyConfig's orchestrator wiring: vault-ctl handle absent forever, segment publishes fail-closed, chunking gated cluster-wide
+gastrolog-2ig247	1860	Narrow AddVault's registry write-hold: buildVaultInstance runs under o.mu, and the dispatcher runs synchronously inside FSM apply
+gastrolog-3hg774	1861	Restarted joiner re-enrolls instead of resuming its identity: the duplicate-ID admission guard then crash-loops the pod forever
+gastrolog-uu1mfa	1862	Removal-gate refusals sanitize into opaque internal errors when the RemoveNode RPC lands on a follower
+gastrolog-1ylwib	1863	TestOrchRel_SealActive_PromotesEveryNodeToSealed failed once under heavy external CPU load (concurrent docker build + k8s rollout)
+gastrolog-2gbgmq	1864	CLI prints its usage block after every runtime/server error, implying the operator mistyped the command
+gastrolog-4wzir1	1865	Search hangs on every node (k8s, after retention routes a sealed chunk toward a cloud vault with an unreachable store); reproduces on main
+gastrolog-2hku7t	1866	Paginated search fails on page 3 through the gateway: a peer rejects the forwarded resume token ('invalid UTF-8')
+gastrolog-38wt0y	1867	All-vault search coordinated by one node returns 59 fewer records than the vaults hold; per-vault searches on the same node are complete
+gastrolog-53edf7	1868	internal/pipeline flow_test waiters gate on wall-clock deadlines; TestPipelineFullPath fails under machine load
+gastrolog-1bz8ak	1869	cluster.sh: first-vault never routes retention to second-vault — created without --retention-disposition route
+gastrolog-26ehc6	1870	Suspected: bound check counts in-flight deletes as still-present on multi-node vaults, refusing admission after a sweep that deleted everything
+gastrolog-5run08	1871	System inspector cluster summary sums every replica: Vaults, Records, Data and Chunks read RF times the cluster's holdings
+gastrolog-1urep0	1872	Vault throughput tables truncate node names to 'gastrolog…' though the table has room
+gastrolog-1354t8	1873	Forwarded unary RPC errors reach the caller as the peer's raw Connect JSON body, with the code guessed from the HTTP status
+gastrolog-1a0ew2	1874	Suspected: a forwarded response near ForwardRPCMaxResponseBytes exceeds the peer client's default 4 MiB gRPC receive limit
+gastrolog-34litp	1875	Retention candidates can be out of WriteStart order, so count and size policies may delete newer chunks than the bound requires
+gastrolog-cveric	1876	Chunking worker can lose a release wakeup: releaseWake.C() is captured after the drain, so a ReleaseSegments notify in that window leaves the released head copy on disk
+gastrolog-2trtnz	1877	Data race on the chunking worker's v.log: the worker writes it while the afterSealBuild goroutine reads it
+gastrolog-1mo33h	1878	TestFollowerForwardingAfterLeaderChange races cluster formation: a follower write right after threeNodeCluster returns can see 'no known leader'
+gastrolog-lt86t5	1879	Suspected: forwarded search, follow and large unary responses hit the peer client's 4 MiB gRPC receive default with no named limit
+gastrolog-112o1q	1880	Suspected: a forwarded handler's plain-text error body with invalid UTF-8 fails to marshal into the error frame
+gastrolog-5qt5xm	1881	Chunking post-seal goroutine is not tied to the worker's lifecycle; it can purge and log after UnregisterVault or Run returns
+gastrolog-2y2x3w	1882	Help anchors at the point of confusion; help pages brought back to the code
+gastrolog-u2lczc	1883	Eligibility and gating made visible (EligibilitySelect beyond the transfer target)
+gastrolog-620fye	1884	Disabled actions carry their reason; destructive actions show consequences before commit
+gastrolog-5yjzx4	1885	Badges, state labels and empty states carry their meaning
+gastrolog-6646h1	1886	Derived, draft, stale or loading data shown as fact
+gastrolog-4xqa9k	1887	Copy sweep: canonical terms, placeholders equal defaults, one-line descriptions
+gastrolog-3y6txc	1888	Inspector internals panels: pipeline backlog, throughput notes, network
+gastrolog-66ssiw	1889	Vault placement and policy truth on the settings card
+gastrolog-bzx0wy	1890	Followers never index the chunks they build: the build path inherits a startup-only leader gate
+gastrolog-52p43g	1891	Chunk detail shows index state per home, not the answering node's copy
+gastrolog-1ky6v6	1892	Memory and JSONL vaults have no V3 consumer: a memory vault with records fails every search, a JSONL sink never writes
+gastrolog-1baneu	1893	Chunk holder records outlive the node: a node that leaves placement or the cluster still counts toward segment release
+gastrolog-xq7u93	1894	GLCBs a home pulls from a peer or receives by retention transfer never get secondary indexes
+gastrolog-4t9wxc	1895	A node that ingests for a vault it does not home never purges its completed/ segments
+gastrolog-5osdzm	1896	An idle vault's last segment never completes, so its newest records stay unsearchable
+gastrolog-22t4ql	1897	Fan-out sends peers a lossy query: coordinator-only pipelines read at most limit records per remote vault, and source_start/source_end/pos are dropped
+gastrolog-3s1y09	1898	A removed node can rejoin as a full voter through RequestMembership
+gastrolog-50l10p	1899	A follower that is briefly unreachable loses its placement, and placement ignores node lifecycle states
+gastrolog-dkduji	1900	The stale-FSM delete sweep decides 'pipeline vault' from a registration that can be momentarily absent
+gastrolog-1swfg2	1901	Draining and Decommissioning are states without behaviour: drain moves nothing, decommissioning refuses nothing
+gastrolog-syno0v	1902	A sealed chunk's GLCB digest never reaches the FSM, so pulled copies are accepted unverified and builds are never compared
+gastrolog-2hw103	1903	Route distribution round-robin and failover are accepted and ignored: every matched destination gets every record
+gastrolog-ggou44	1904	A vault's storage class does not choose where its bytes land: every pipeline root sits in the node home
+gastrolog-4usw5w	1905	The cloud-backed warm cache never evicts pipeline GLCBs: CacheBudget, LRU and TTL have no effect
+gastrolog-1j3ns7	1906	The CLI has no follow command
+gastrolog-2fed51	1907	Learner promotion: no alert for a stuck learner, no vault-ctl force-promote, Maintenance learners promoted
+gastrolog-4sk23m	1908	Cluster CA rotation has a reaction and no trigger
+gastrolog-5i6idq	1909	Released-segment tombstones are never pruned: every vault-ctl snapshot carries every segment ever released
+gastrolog-qqn0ac	1910	The _reason routing attribute is always empty, so routes matching on it never match
+gastrolog-2zvxq5	1911	A filtered search's histogram omits every vault led on another node
+gastrolog-5m1wxq	1912	A lower time bound narrows a chunk scan by physical position, silently dropping in-window records whose timestamps are out of physical order
+gastrolog-4rt4x5	1913	A follower home that is a sealed manifest behind never builds that chunk
+gastrolog-4x3znx	1914	A corrupt pulled segment is re-fetched from the same source forever; a healthy holder is never tried
+gastrolog-3qhgkj	1915	A vault instance built while its vault-ctl group creation is deferred is never wired to the group
+gastrolog-55y4zs	1916	The query memory budget is neither one ledger nor reported as ResourceExhausted
+gastrolog-4u8rkm	1917	Retire the legacy replication machinery V3 no longer reaches: ChunkReplicator paths, DrainInstance/DrainVault, WaitForReplica
+gastrolog-3x1yml	1918	Job events hand subscribers the live progress record, so the job event log reads it without its lock
+gastrolog-3ozhe7	1919	Ascending paging over remote vaults repeats each page's last record
+gastrolog-6c9rwx	1920	A window-less search builds histogram buckets per node, so the merged histogram's grid does not line up
+gastrolog-9npsna	1921	A peer search that fails on its memory budget tears down a healthy peer connection
+gastrolog-2448ej	1922	WaitVaultReady is not woken when a vault's vault-ctl group first applies
+gastrolog-jdqlua	1923	Chunk tombstones are never pruned, and their timestamps come from each node's clock inside FSM apply
+gastrolog-1wl1wf	1924	Vault teardown never cancels index jobs: it cancels the index-build: prefix, but the jobs are named index-rebuild:
+gastrolog-5mrmtu	1925	Vault teardown leaves GLCB catch-up pulls and some cloud uploads running
+gastrolog-3r9n7x	1926	The vault-ctl leader adopts any well-formed GLCB at the canonical path and seals it without checking it against the manifest
+gastrolog-58z5jr	1927	A divergent GLCB can keep being served from a cached mapping, and can reach the cloud before its landing check
+gastrolog-1s25g2	1928	A seal request on a node that is not the chunking leader answers 'nothing to seal' from a lagging FSM
+gastrolog-5i7byw	1929	Deleting a vault leaves its data on every node: segments, GLCBs and its Raft group directory survive the delete and a restart
+gastrolog-rkldhk	1930	Each cloud-backed chunk is uploaded by two nodes: the 'leader-only' upload gate is a flag fixed when the vault instance is built
+gastrolog-2uwh5r	1931	A search fails outright with Internal when a remote node's vault is not yet ready, instead of skipping that vault
+gastrolog-29hvit	1932	A removed node that restarts without an empty home crash-loops under a new ID, hangs 'cluster status', and the cluster logs nothing when refusing it
+gastrolog-xgbf6x	1933	Two RPC errors print a vault or storage ID as raw bytes
+gastrolog-56grfo	1934	The Raft election-storm warning reads one election as 12 per minute: its rate is taken over a single 5 s tick
+gastrolog-52kv5y	1935	k8s-deps.yml pulls every dependency image on each start, so a fresh kubernetes-up fails offline, and minio keeps its bucket on an emptyDir
+gastrolog-5s1e0t	1936	react-doctor reports 21 render-correctness errors: refs mutated during render, prop callbacks invoked during render, a state updater with side effects
+gastrolog-5b67me	1937	A source-ordered search fails outright when a sealed chunk's records carry no source timestamp, and silently omits such records from chunks that have some
+gastrolog-1i6xqy	1938	A whole-cluster restart deadlocks: joiners wait for the bootstrap node's join token, and it waits for their quorum
+gastrolog-3h1f1e	1939	docker-entrypoint.sh passes two server flags that no longer exist: setting GASTROLOG_WRITE_BOOTSTRAP_TOKEN or GASTROLOG_BOOTSTRAP_TOKEN_FILE stops the server at startup
+gastrolog-1mp2cf	1940	GetContext answers a missing anchor with the cluster's oldest records, and drops a remote failure mid-window as if the window were complete
+gastrolog-ukmq3m	1941	A search, histogram or stats result silently leaves out a vault that is not ready, with nothing in the response saying the answer is partial
+gastrolog-3te6t2	1942	Tracker IDs remain in query.proto comments, and IsPlacementChurnErr's doc describes a substring fallback the code does not have
+gastrolog-41tg7k	1943	Forwarded vault RPCs answer a not-ready vault as Internal: ListChunks (and other non-query forward handlers) bypass the typed not-ready answer
+gastrolog-4m4qxg	1944	Records accepted on a non-home node are lost when the last route to the vault is removed or disabled: the origin pipeline is unregistered without draining
+gastrolog-1nhjsd	1945	A node that misses a vault delete keeps the deleted vault running until restart and its files forever: snapshot install and boot-time replay fire no delete side effects
+gastrolog-44y6ae	1946	Runtime join and eviction reinit discard local vaults but leave their pipeline roots, vault dirs and vault-ctl group dirs, and their pipeline registrations keep running
+gastrolog-2ax1pd	1947	Notification.NodeID and Drain are never set, and dispatch_test's remote_node_dir_skipped case passes vacuously
+gastrolog-2r9dpl	1948	TestTriggerArchivalSweepConcurrentTriggersClaimOnce counts every system load as an archival run, so a cron tick already in flight makes it fail under load
+gastrolog-11t5mn	1949	Runtime 'cluster join' loses the node's identity: it renames raft/, which holds the node-ID store, so the next restart cannot resume as the joined node
+gastrolog-4hezpr	1950	Every normal cluster-server shutdown logs one ERROR per lane: 'cluster gRPC server error … use of closed network connection'
+gastrolog-4o9lt8	1951	Vault deletion does not wait for in-flight scheduler jobs that write under the vault's roots, so a write can land in a directory while it is being removed
+gastrolog-33n2zd	1952	Re-registering a vault's pipeline gathers its files without waiting for the old registration's workers, so a late write can land in a root after the gather
+gastrolog-fjfoqw	1953	The CLI cannot set a route's priority: 'config route create' has no --priority flag, though it lists and shows priority and the UI sets it
+gastrolog-xl8vey	1954	VaultInstance.IsFollower and LeaderNodeID are written under the orchestrator read lock and read with no lock: a data race the race detector reports
+gastrolog-u8vezb	1955	A new node given a file storage that still holds another node's vault data adopts it: manifest-known chunks are served as its own local copies without being placed or received
+gastrolog-2kfy50	1956	The cloud index can hold a chunk twice: every listing then double-counts it, and a search that opens it twice deadlocks against warm-cache eviction
+gastrolog-1475mr	1957	Chunk metadata invents start times: open and created chunks are seeded with the chunk's open time as WriteStart, IngestStart and SourceStart, and SourceStart stays invented after seal
+gastrolog-1ctw0d	1958	Vault instances placed on a real file storage never get the integrity verifier: cloud downloads and uploads skip the sealed-digest check in the normal production setup
+gastrolog-6am6zn	1959	Lint does not enforce the React Compiler rules: react-hooks/refs is off and nothing bans useCallback/useMemo/React.memo, which 11 files still use
+gastrolog-2t5yvk	1960	EditableGrid's insert-row-after puts the new row's key at the end of the key list, so the rows below the insertion take each other's keys
+gastrolog-520ng4	1961	The Raft transport trusts the caller-supplied server ID in RPC headers: any member can send Raft RPCs as another server, including posing as the leader
+gastrolog-izjuek	1962	A vault deleted with its data during a cloud outage leaves its cloud objects in the bucket forever: a failed purge is never retried
+gastrolog-gbz9c9	1963	Re-creating a vault with the same ID while its teardown waits on an unreachable cloud store holds config applies for the cloud timeout
+gastrolog-54q38e	1964	TestAlarmDetailCarriesNoSourceNotation is flaky: its Go-duration matcher finds '6h0s' inside random chunk IDs
+gastrolog-5fr95n	1965	A node in the full-Run multi-node harness intermittently fails to shut down within a minute under load
+gastrolog-5s08xw	1966	Cloud downloads and uploads verify only the GLCB footer digest, never the bytes: a forged object with the original footer is served, and an altered local copy can be uploaded
+gastrolog-ye602d	1967	After one failed cloud upload the chunk manager stays degraded and the cloud-health sweep skips it, so the chunk is never retried until some other cloud call succeeds
+gastrolog-5875ox	1968	Chunk delete, upload/adopt and the cloud re-warm download block on the chunk lock, so they stall every new reader behind a long-lived cursor and can deadlock a search that nests cursors
+gastrolog-5cffyn	1969	btree FindGE/Delete skip equal keys in earlier leaves; the only duplicate-key trees serve a legacy recovered active chunk
+gastrolog-486gmz	1970	A vault re-registration during an import or export panics with 'send on closed channel'; in an export job the panic kills the node
+gastrolog-3ojh8m	1971	A peer-pulled segment whose only holder leaves placement is stranded under the old root when its origin is gone
+gastrolog-5exzdl	1972	A placement change can drop every home that holds a sealed chunk: its GLCB becomes unreachable and a later tombstone deletes the last copy
+gastrolog-14c8sv	1973	TestSupervisorUnregisterVaultWaitCoversInFlightWork can hang: synctest.Wait never returns while a collection worker waits on a mutex held by a parked catch-up pull
+gastrolog-19u4nx	1974	The GLCB landing check compares only the footer digest: an altered copy that keeps its footer is indexed and claims a holder receipt
+gastrolog-utnfwc	1975	A cloud object that fails verification after its chunk is cloud-backed is never repaired, even when a home holds a verified local copy
+gastrolog-1cc2fl	1976	GCS upload commits a truncated object when the source reader fails
+gastrolog-2zotyr	1977	Two cloud loose ends from gastrolog-5s08xw: storage-cloud help says reads use range requests; retention of a kept-local chunk leaves its cloud object
+gastrolog-hd2egl	1978	Make the vault-ctl manifest the only owner of chunk metadata
+gastrolog-5j2waa	1979	Retire the in-memory config store (--config-type memory)
+gastrolog-3r3ag9	1980	Retire memory vaults through the whole stack
+gastrolog-64qdp8	1981	Reconcile docs/ with the current system: obsolete superseded designs, fix stale statements
+gastrolog-1fn60j	1982	A rolling upgrade that adds a Raft command type diverges replicas: nodes on the older binary skip the command while upgraded nodes apply it
+gastrolog-3idhue	1983	Rename the completed-segment registry to the vault segment manifest, and fold the per-segment maps into its entries
+gastrolog-58v7kg	1984	Rename temperature wording through the stack: cached copy / uncached for chunk copies, prefetch for page-cache pre-loading
+gastrolog-4nz7lz	1985	Remove issue IDs and history from .proto comments, and make the commit hook scan .proto files
+gastrolog-d4al37	1986	TestOrchPipeline_UnpurgeableStagingCopyHoldsReleasedSegmentTombstones fails under full-suite load: a restarted member reads as having pruned its released-segment tombstones
+gastrolog-3lfnia	1987	Data race: Orchestrator.groupMgr is written by ApplyConfig while a scheduler job reads it
+gastrolog-20ay5c	1988	Data race: file chunk Manager.Close races an in-flight uploadToCloud
+gastrolog-5xpnvy	1989	Show each node's protocol level and the cluster's active protocol level in the UI and the CLI
+gastrolog-2f2ib2	1990	kubernetes-up aborts before wiring when the NodePort is not routable yet: its /readyz probe is one-shot under set -e
+gastrolog-4orbij	1991	Bump dependencies with reachable vulnerabilities: Go toolchain 1.27.4, x/net, klauspost/compress, brotli, and frontend audit findings
+gastrolog-4an6qc	1992	Frontend regexes with super-linear backtracking: duration, schedule, query-draft and environment-colour parsing
+gastrolog-2h79az	1993	Upgrade eslint-plugin-sonarjs to 4.2.x and typescript-eslint to 8.72.x, clearing the 47 lint errors their new rules raise
+gastrolog-5bkfko	1994	Setup wizard drops the vault directory and creates a vault no node can host
+gastrolog-4u337h	1995	CLI cluster status prints wrong node IDs in the node table
+gastrolog-4v4g19	1996	Inspector vault throughput shows phantom homes and replication lag on an RF=1 vault
+gastrolog-69vkr0	1997	UI RPCs hang forever after navigating away from search: streams exhaust the browser's per-host connection limit on plain HTTP
+gastrolog-2gz9fr	1998	Data race: VaultInstance.IsFollower is written by reconcileInstanceRole under RLock and read by the lifecycle reconciler without a lock
+gastrolog-5m0uac	1999	config node add-storage without --path creates a file storage with an empty path; the vault placed on it keeps its files in the node home
+gastrolog-3153cj	2000	Creating a vault logs a false WARN on every node: 'vault directory was missing and has been recreated empty — it may have been lost'
+gastrolog-40d6u2	2001	Export to a vault fails with 'vault not ready' when the request lands on a node that is not one of the target vault's homes
+gastrolog-4q0ykx	2002	Export-to-vault buffers every matched record in memory and appends one acknowledged record at a time; '| head N' does not bound the buffer, although the budget error recommends it
+gastrolog-nkrfq9	2003	'gastrolog job get' never finds a job, and 'job list' prints job IDs nothing accepts
+gastrolog-30lqa3	2004	The CLI has no export-to-vault command
+gastrolog-3ox6xn	2005	'config route create --expression' help says an empty expression matches everything; it matches nothing
+gastrolog-2w72rf	2006	A clean shutdown logs 'cluster gRPC server error: use of closed network connection' at ERROR once per Raft lane
+gastrolog-5hajy8	2007	justfile comments carry tracker IDs, and the pre-commit tracker-ID check does not scan justfiles
