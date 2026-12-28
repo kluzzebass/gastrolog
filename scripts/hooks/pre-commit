@@ -17,7 +17,8 @@ NC='\033[0m'
 
 failed=0
 
-# Tracker IDs must not enter the codebase.
+# Issue references must not enter the codebase, neither GitHub numbers nor the
+# older gastrolog-<id> form.
 #
 # AGENTS.md: source files are not historical documents. A comment citing a
 # ticket is a dangling pointer — issues close, tombstone and get superseded —
@@ -40,14 +41,18 @@ failed=0
 # one git grep and can never be satisfied by not touching the file.
 SRC_PATHS=$(printf "%s " '*.go' '*.ts' '*.tsx' ':!*/gen/*')
 if true; then
-  printf "Checking for tracker IDs in source... "
-  HITS=$(git grep -nE 'gastrolog-[a-z0-9]{4,}' -- $SRC_PATHS 2>/dev/null \
-    | grep -vE 'gastrolog-(raft|cluster|node|test|lifecycle|connection)\b' || true)
+  printf "Checking for issue references in source... "
+  # No \b in a git grep pattern: macOS git matches nothing with it.
+  HITS=$(
+    git grep -nE 'gastrolog-[a-z0-9]{4,}' -- $SRC_PATHS 2>/dev/null \
+      | grep -vE 'gastrolog-(raft|cluster|node|test|lifecycle|connection)\b' || true
+    git grep -niE '(^|[^a-z])(issues?|see|fix(es|ed)?|close[sd]?|resolve[sd]?|refs?|per|bug|the) #[0-9]{1,5}([^0-9a-z]|$)|\(#[0-9]{1,5}\)|github\.com/kluzzebass/gastrolog/issues/[0-9]' -- $SRC_PATHS 2>/dev/null || true
+  )
   if [ -z "$HITS" ]; then
     printf "${GREEN}ok${NC}\n"
   else
     printf "${RED}FAILED${NC}\n"
-    echo "  Tracker IDs belong in COMMIT MESSAGES ONLY. Put the reason in the comment:"
+    echo "  Issue references belong in COMMIT MESSAGES ONLY. Put the reason in the comment:"
     echo "$HITS" | sed 's/^/    /' | head -20
     failed=1
   fi
